@@ -35,6 +35,7 @@ Senior Site Reliability Engineer (10+ years) obsessed with **minimalist, rock-so
 | [**vps-singbox-proxy-architecture**](https://github.com/sixgod-Code/vps-singbox-proxy-architecture) | Network & FinOps | Grey-cloud direct vs Cloudflare CDN vs residential exit diagrams + **GCP 195 GiB auto-poweroff egress circuit breaker** |
 | [**pve-mini-pc-homelab-guide**](https://github.com/sixgod-Code/pve-mini-pc-homelab-guide) | Virtualization | Proxmox VE 9 on AMD Ryzen Mini PC, **~4.6W idle power tuning**, iGPU/IOMMU prep & clean Ubuntu LTS templates |
 | [**android-tv-debloat-aerial-guide**](https://github.com/sixgod-Code/android-tv-debloat-aerial-guide) | Embedded Android | No-root, 100% reversible ADB debloat scripts for TCL / Xiaomi smart TVs & minimalist launcher setup |
+| [**selfhosted-ai-stack-hardening**](https://github.com/sixgod-Code/selfhosted-ai-stack-hardening) | Private AI & SecOps | Loopback-only Docker + Caddy dual-track auth + UFW bridge-scoped Streamable HTTP MCP (17 tools) & honest SRE right-sizing post-mortem |
 
 ---
 
