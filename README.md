@@ -1,44 +1,87 @@
-<div align="center">
+```markdown
+# sixgod-Code
 
-# ⚡ 0xSixGod
+### Senior SRE · Cloud Security · Cost Optimization · Self-Hosted AI Infrastructure
 
-**10+ Years Senior SRE · HomeLab Architect · Embedded Linux & Cloud Cost Governance**
+I design, harden, and optimize production systems across cloud, VPS, homelab, and self-hosted AI environments.
 
-[![Linux](https://img.shields.io/badge/Linux-Debian%20%7C%20Armbian-FCC624?style=flat-square&logo=linux&logoColor=black)](#)
-[![OpenWrt](https://img.shields.io/badge/Router-ImmortalWrt%20%7C%20OpenWrt-00B5E2?style=flat-square&logo=openwrt&logoColor=white)](#)
-[![Proxmox](https://img.shields.io/badge/Virtualization-Proxmox%20VE-E57000?style=flat-square&logo=proxmox&logoColor=white)](#)
-[![Docker](https://img.shields.io/badge/Containers-Docker%20%7C%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white)](#)
-[![Networking](https://img.shields.io/badge/Network-nftables%20%7C%20sing--box%20%7C%20BGP%2FCDN-6E40C9?style=flat-square)](#)
-[![Cloud](https://img.shields.io/badge/Cloud-GCP%20%7C%20Cloudflare%20%7C%20FinOps-4285F4?style=flat-square&logo=googlecloud&logoColor=white)](#)
+With 10 years of Senior SRE experience, my work focuses on:
 
-</div>
+- Production security reviews and hardening
+- Cloud and VPS cost optimization
+- Self-hosted AI infrastructure
+- Cross-border networking and connectivity benchmarking
+- Infrastructure automation and operational reliability
+- Low-power homelab design and lifecycle management
 
----
-
-### 🛠️ About Me
-
-Senior Site Reliability Engineer (10+ years) obsessed with **minimalist, rock-solid, low-power infrastructure** — from 2W ARM SBCs and silent Proxmox mini-PC clusters to zero-surprise cloud cost guardrails and practical AI automation.
-
-- **Philosophy**: Zero bloat · Deterministic configs · Always back up before changing · Verify from kernel logs, never guess.
-- **Core Stack**: Linux Kernel & Networking (`nftables`, `iproute2`, `BBR`), Proxmox VE, OpenWrt / ImmortalWrt, Armbian, Docker, Shell / Python / Automation.
-- **Available For**: Remote SRE consulting — VPS/Docker production hardening, automated encrypted backups, cloud egress/billing circuit-breakers, and self-hosted AI/HomeLab architecture.
+> **Available for Fixed-Scope Production Hardening & Cloud Cost Audits**  
+> Practical, outcome-focused reviews for VPS, cloud, homelab, and self-hosted AI environments.
 
 ---
 
-### 📦 Featured Playbooks & Automation Scripts
+## Featured Work
 
-| Repository | Focus | Highlights |
-| :--- | :--- | :--- |
-| [**phicomm-n1-immortalwrt-homeproxy**](https://github.com/sixgod-Code/phicomm-n1-immortalwrt-homeproxy) | ARM Side-Router | ImmortalWrt `k6.12` + HomeProxy & dormant OpenClash dual-engine, LuCI `26.349` fix & 1:1 eMMC cloning |
-| [**h618-armbian-guide**](https://github.com/sixgod-Code/h618-armbian-guide) | Allwinner H618 Linux | `TDC-KM-128G / PaiNet-P3` Armbian eMMC install, 3 must-fix kernel pitfalls, ZRAM/Ramlog longevity & eMMC health script |
-| [**homeproxy-vs-openclash-playbook**](https://github.com/sixgod-Code/homeproxy-vs-openclash-playbook) | Transparent Proxy | Real-IP `nftables` vs Fake-IP `Mihomo` benchmarks, single-arm router rules & zero-conflict engine switcher |
-| [**vps-singbox-proxy-architecture**](https://github.com/sixgod-Code/vps-singbox-proxy-architecture) | Network & FinOps | Grey-cloud direct vs Cloudflare CDN vs residential exit diagrams + **GCP 195 GiB auto-poweroff egress circuit breaker** |
-| [**pve-mini-pc-homelab-guide**](https://github.com/sixgod-Code/pve-mini-pc-homelab-guide) | Virtualization | Proxmox VE 9 on AMD Ryzen Mini PC, **~4.6W idle power tuning**, iGPU/IOMMU prep & clean Ubuntu LTS templates |
-| [**android-tv-debloat-aerial-guide**](https://github.com/sixgod-Code/android-tv-debloat-aerial-guide) | Embedded Android | No-root, 100% reversible ADB debloat scripts for TCL / Xiaomi smart TVs & minimalist launcher setup |
-| [**selfhosted-ai-stack-hardening**](https://github.com/sixgod-Code/selfhosted-ai-stack-hardening) | Private AI & SecOps | Loopback-only Docker + Caddy dual-track auth + UFW bridge-scoped Streamable HTTP MCP (17 tools) & honest SRE right-sizing post-mortem |
+### Security & Production SRE
+
+| Repository | What it covers | Links |
+|---|---|---|
+| [`vibe-vps-audit`](https://github.com/sixgod-Code/vibe-vps-audit) | VPS security auditing, production checks, and actionable hardening guidance | [Live Pages](https://sixgod-code.github.io/vibe-vps-audit/) · [Repository](https://github.com/sixgod-Code/vibe-vps-audit) |
+| [`selfhosted-ai-stack-hardening`](https://github.com/sixgod-Code/selfhosted-ai-stack-hardening) | Security patterns and operational hardening for self-hosted AI stacks | [Repository](https://github.com/sixgod-Code/selfhosted-ai-stack-hardening) |
+
+### Networking & Cross-Border Benchmarks
+
+| Repository | What it covers | Links |
+|---|---|---|
+| [`cross-border-ai-bench`](https://github.com/sixgod-Code/cross-border-ai-bench) | Cross-border AI connectivity, latency, throughput, and reliability benchmarking | [Live Dashboard](https://sixgod-code.github.io/cross-border-ai-bench/) · [Repository](https://github.com/sixgod-Code/cross-border-ai-bench) |
+| [`vps-singbox-proxy-architecture`](https://github.com/sixgod-Code/vps-singbox-proxy-architecture) | VPS-based sing-box proxy architecture and deployment patterns | [Repository](https://github.com/sixgod-Code/vps-singbox-proxy-architecture) |
+| [`homeproxy-vs-openclash-playbook`](https://github.com/sixgod-Code/homeproxy-vs-openclash-playbook) | Practical comparison and deployment playbook for HomeProxy and OpenClash | [Repository](https://github.com/sixgod-Code/homeproxy-vs-openclash-playbook) |
+| [`phicomm-n1-immortalwrt-homeproxy`](https://github.com/sixgod-Code/phicomm-n1-immortalwrt-homeproxy) | Phicomm N1, ImmortalWrt, and HomeProxy deployment guidance | [Repository](https://github.com/sixgod-Code/phicomm-n1-immortalwrt-homeproxy) |
+
+### Low-Power HomeLab & Automation
+
+| Repository | What it covers | Links |
+|---|---|---|
+| [`pve-mini-pc-homelab-guide`](https://github.com/sixgod-Code/pve-mini-pc-homelab-guide) | Proxmox VE homelab design for compact, low-power mini PCs | [Repository](https://github.com/sixgod-Code/pve-mini-pc-homelab-guide) |
+| [`h618-armbian-guide`](https://github.com/sixgod-Code/h618-armbian-guide) | Armbian setup, tuning, and practical deployment guidance for H618 devices | [Repository](https://github.com/sixgod-Code/h618-armbian-guide) |
+| [`android-tv-debloat-aerial-guide`](https://github.com/sixgod-Code/android-tv-debloat-aerial-guide) | Android TV debloating and Aerial-based lightweight media setups | [Repository](https://github.com/sixgod-Code/android-tv-debloat-aerial-guide) |
+| [`github-repo-watcher`](https://github.com/sixgod-Code/github-repo-watcher) | Lightweight repository monitoring and automation workflows | [Repository](https://github.com/sixgod-Code/github-repo-watcher) |
 
 ---
 
-<div align="center">
-<sub>Built with minimalism and verified on real hardware.</sub>
-</div>
+## What I Bring to Production
+
+- **Security-first operations** — reduce attack surface without adding unnecessary complexity
+- **Cost-aware architecture** — identify waste, right-size infrastructure, and improve utilization
+- **Reliable automation** — make recurring operational work observable and repeatable
+- **Measured networking** — benchmark real-world performance instead of relying on assumptions
+- **Self-hosting pragmatism** — balance privacy, performance, maintenance, and total cost of ownership
+- **Clear documentation** — turn complex infrastructure decisions into usable runbooks and playbooks
+
+---
+
+## Engagement Scope
+
+Best suited for fixed-scope work such as:
+
+- VPS and cloud security audits
+- Production hardening reviews
+- Cloud cost and infrastructure efficiency audits
+- Self-hosted AI stack reviews
+- Network architecture and cross-border performance benchmarking
+- Homelab and low-power infrastructure planning
+- Operational runbooks, remediation plans, and deployment playbooks
+
+---
+
+## Connect
+
+- GitHub: [@sixgod-Code](https://github.com/sixgod-Code)
+- Projects: Browse the repositories above
+- Collaboration: Open an issue or start a discussion in the relevant repository
+
+> Build securely. Spend intentionally. Operate reliably.
+```
+
+### New SRE & AI Infrastructure Releases
+- **[prism-ai-gateway](https://github.com/sixgod-Code/prism-ai-gateway)** — Clean, self-hosted OpenAI-compatible AI API Relay Gateway with automatic 429/502 failover, model alias routing, and plain USD budget circuit breakers.
+- **[ai-bill-breaker](https://github.com/sixgod-Code/ai-bill-breaker)** — Zero-dependency Linux egress & AI API cost circuit breaker (vnstat + budget caps + signed webhooks).
