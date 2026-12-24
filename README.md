@@ -1,4 +1,3 @@
-```markdown
 # sixgod-Code
 
 ### Senior SRE · Cloud Security · Cost Optimization · Self-Hosted AI Infrastructure
@@ -9,9 +8,9 @@ With 10 years of Senior SRE experience, my work focuses on:
 
 - Production security reviews and hardening
 - Cloud and VPS cost optimization
-- Self-hosted AI infrastructure
+- Self-hosted AI infrastructure & API gateways
 - Cross-border networking and connectivity benchmarking
-- Infrastructure automation and operational reliability
+- Infrastructure automation, encrypted backups, and edge observability
 - Low-power homelab design and lifecycle management
 
 > **Available for Fixed-Scope Production Hardening & Cloud Cost Audits**  
@@ -21,11 +20,15 @@ With 10 years of Senior SRE experience, my work focuses on:
 
 ## Featured Work
 
-### Security & Production SRE
+### Security, Reliability & Cost Guardrails
 
 | Repository | What it covers | Links |
 |---|---|---|
-| [`vibe-vps-audit`](https://github.com/sixgod-Code/vibe-vps-audit) | VPS security auditing, production checks, and actionable hardening guidance | [Live Pages](https://sixgod-code.github.io/vibe-vps-audit/) · [Repository](https://github.com/sixgod-Code/vibe-vps-audit) |
+| [`vibe-vps-audit`](https://github.com/sixgod-Code/vibe-vps-audit) | Zero-dependency VPS security auditing, production checks, and actionable hardening guidance | [Live Pages](https://sixgod-code.github.io/vibe-vps-audit/) · [Repository](https://github.com/sixgod-Code/vibe-vps-audit) |
+| [`prism-ai-gateway`](https://github.com/sixgod-Code/prism-ai-gateway) | Self-hosted OpenAI-compatible AI API relay gateway with 429/502 failover, model alias routing, and USD budget caps | [Repository](https://github.com/sixgod-Code/prism-ai-gateway) |
+| [`ai-bill-breaker`](https://github.com/sixgod-Code/ai-bill-breaker) | Linux egress & AI API budget circuit breaker (`vnstat` + hard spend limits + signed webhooks) | [Repository](https://github.com/sixgod-Code/ai-bill-breaker) |
+| [`cf-r2-encrypted-backup`](https://github.com/sixgod-Code/cf-r2-encrypted-backup) | Zero-dependency atomic client-side encrypted backup CLI for Cloudflare R2 with automated `restore-drill` | [Repository](https://github.com/sixgod-Code/cf-r2-encrypted-backup) |
+| [`uptime-edge-lite`](https://github.com/sixgod-Code/uptime-edge-lite) | Global HTTP/API uptime monitor & dark-mode status dashboard on Cloudflare Workers + D1 + Cron Triggers | [Repository](https://github.com/sixgod-Code/uptime-edge-lite) |
 | [`selfhosted-ai-stack-hardening`](https://github.com/sixgod-Code/selfhosted-ai-stack-hardening) | Security patterns and operational hardening for self-hosted AI stacks | [Repository](https://github.com/sixgod-Code/selfhosted-ai-stack-hardening) |
 
 ### Networking & Cross-Border Benchmarks
@@ -66,7 +69,7 @@ Best suited for fixed-scope work such as:
 - VPS and cloud security audits
 - Production hardening reviews
 - Cloud cost and infrastructure efficiency audits
-- Self-hosted AI stack reviews
+- Self-hosted AI stack & AI gateway reviews
 - Network architecture and cross-border performance benchmarking
 - Homelab and low-power infrastructure planning
 - Operational runbooks, remediation plans, and deployment playbooks
@@ -80,8 +83,3 @@ Best suited for fixed-scope work such as:
 - Collaboration: Open an issue or start a discussion in the relevant repository
 
 > Build securely. Spend intentionally. Operate reliably.
-```
-
-### New SRE & AI Infrastructure Releases
-- **[prism-ai-gateway](https://github.com/sixgod-Code/prism-ai-gateway)** — Clean, self-hosted OpenAI-compatible AI API Relay Gateway with automatic 429/502 failover, model alias routing, and plain USD budget circuit breakers.
-- **[ai-bill-breaker](https://github.com/sixgod-Code/ai-bill-breaker)** — Zero-dependency Linux egress & AI API cost circuit breaker (vnstat + budget caps + signed webhooks).
