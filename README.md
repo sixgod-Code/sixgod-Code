@@ -56,7 +56,6 @@ With 10 years of Senior SRE experience, my work focuses on:
 | [`pve-mini-pc-homelab-guide`](https://github.com/sixgod-Code/pve-mini-pc-homelab-guide) | Proxmox VE homelab design for compact, low-power mini PCs | [Repository](https://github.com/sixgod-Code/pve-mini-pc-homelab-guide) |
 | [`h618-armbian-guide`](https://github.com/sixgod-Code/h618-armbian-guide) | Armbian setup, tuning, and practical deployment guidance for H618 devices | [Repository](https://github.com/sixgod-Code/h618-armbian-guide) |
 | [`android-tv-debloat-aerial-guide`](https://github.com/sixgod-Code/android-tv-debloat-aerial-guide) | Android TV debloating and Aerial-based lightweight media setups | [Repository](https://github.com/sixgod-Code/android-tv-debloat-aerial-guide) |
-| [`github-repo-watcher`](https://github.com/sixgod-Code/github-repo-watcher) | Lightweight repository monitoring and automation workflows | [Repository](https://github.com/sixgod-Code/github-repo-watcher) |
 
 ---
 
