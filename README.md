@@ -26,7 +26,6 @@ With 10 years of Senior SRE experience, my work focuses on:
 |---|---|---|
 | [`vibe-vps-audit`](https://github.com/sixgod-Code/vibe-vps-audit) | Zero-dependency VPS security auditing, production checks, and actionable hardening guidance | [Live Pages](https://sixgod-code.github.io/vibe-vps-audit/) · [Repository](https://github.com/sixgod-Code/vibe-vps-audit) |
 | [`docker-compose-sec-lint`](https://github.com/sixgod-Code/docker-compose-sec-lint) | Zero-dependency Python static security linter for `docker-compose.yml` & `Dockerfile` with A–F scoring and SARIF 2.1.0 | [Repository](https://github.com/sixgod-Code/docker-compose-sec-lint) |
-| [`sre-vps-hardening-ansible`](https://github.com/sixgod-Code/sre-vps-hardening-ansible) | 7 idempotent Ansible hardening roles for Debian 12 / Ubuntu 24.04 (SSH pre-validation, UFW, Fail2ban, BBR, Docker, Caddy) | [Repository](https://github.com/sixgod-Code/sre-vps-hardening-ansible) |
 | [`selfhosted-ai-stack-hardening`](https://github.com/sixgod-Code/selfhosted-ai-stack-hardening) | Security patterns and operational hardening for self-hosted AI stacks | [Repository](https://github.com/sixgod-Code/selfhosted-ai-stack-hardening) |
 
 ### Self-Hosted AI Infrastructure, Cost Guardrails & Reliability
@@ -35,7 +34,6 @@ With 10 years of Senior SRE experience, my work focuses on:
 |---|---|---|
 | [`prism-ai-gateway`](https://github.com/sixgod-Code/prism-ai-gateway) | Self-hosted OpenAI-compatible AI API relay gateway with 429/502 failover, model alias routing, and USD budget caps | [Repository](https://github.com/sixgod-Code/prism-ai-gateway) |
 | [`ai-bill-breaker`](https://github.com/sixgod-Code/ai-bill-breaker) | Linux egress & AI API budget circuit breaker (`vnstat` + hard spend limits + signed webhooks) | [Repository](https://github.com/sixgod-Code/ai-bill-breaker) |
-| [`cf-r2-encrypted-backup`](https://github.com/sixgod-Code/cf-r2-encrypted-backup) | Zero-dependency atomic client-side encrypted backup CLI for Cloudflare R2 with automated `restore-drill` | [Repository](https://github.com/sixgod-Code/cf-r2-encrypted-backup) |
 | [`uptime-edge-lite`](https://github.com/sixgod-Code/uptime-edge-lite) | Global HTTP/API uptime monitor & dark-mode status dashboard on Cloudflare Workers + D1 + Cron Triggers | [Repository](https://github.com/sixgod-Code/uptime-edge-lite) |
 
 ### Networking & Cross-Border Benchmarks
