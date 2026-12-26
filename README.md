@@ -20,6 +20,13 @@ With 10 years of Senior SRE experience, my work focuses on:
 
 ## Featured Work
 
+### Native Android & Edge AI Apps
+
+| Repository | What it covers | Links |
+|---|---|---|
+| [`sixgod-tv`](https://github.com/sixgod-Code/sixgod-tv) | Lightweight, zero-ad native Android IPTV player (Media3 ExoPlayer) with parallel GitHub M3U/TXT aggregation, 6.5s auto-failover, cinema gestures, and PiP | [Release v1.1.0](https://github.com/sixgod-Code/sixgod-tv/releases/tag/v1.1.0) · [Repository](https://github.com/sixgod-Code/sixgod-tv) |
+| [`cyber-desk-ai`](https://github.com/sixgod-Code/cyber-desk-ai) | Turn any spare Android phone into a 7×24 Vector/EMO-style glowing-eyes AI desk companion (`Gemini Desk` Live + `Muse Desk` BLE v5 / Noise_XX voice) | [Release v1.2.0](https://github.com/sixgod-Code/cyber-desk-ai/releases/tag/v1.2.0) · [Repository](https://github.com/sixgod-Code/cyber-desk-ai) |
+
 ### Security, Auditing & Automated Hardening
 
 | Repository | What it covers | Links |
@@ -33,7 +40,7 @@ With 10 years of Senior SRE experience, my work focuses on:
 | Repository | What it covers | Links |
 |---|---|---|
 | [`prism-ai-gateway`](https://github.com/sixgod-Code/prism-ai-gateway) | Self-hosted OpenAI-compatible AI API relay gateway with 429/502 failover, model alias routing, and USD budget caps | [Repository](https://github.com/sixgod-Code/prism-ai-gateway) |
-| [`ai-bill-breaker`](https://github.com/sixgod-Code/ai-bill-breaker) | Linux egress & AI API budget circuit breaker (`vnstat` + hard spend limits + signed webhooks) | [Repository](https://github.com/sixgod-Code/ai-bill-breaker) |
+| [`ai-bill-breaker`](https://github.com/sixgod-Code/ai-bill-breaker) | Zero-dependency Python 3.10+ Linux egress & multi-provider AI API budget circuit breaker (`vnstat` + burn-rate forecast, OpenAI/OpenRouter/Anthropic/Prism, HMAC-V2/Discord/Slack/Telegram, safe kill-switches, Prometheus) | [Repository](https://github.com/sixgod-Code/ai-bill-breaker) |
 | [`uptime-edge-lite`](https://github.com/sixgod-Code/uptime-edge-lite) | Global HTTP/API uptime monitor & dark-mode status dashboard on Cloudflare Workers + D1 + Cron Triggers | [Repository](https://github.com/sixgod-Code/uptime-edge-lite) |
 
 ### Networking & Cross-Border Benchmarks
