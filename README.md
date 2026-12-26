@@ -1,96 +1,54 @@
 # sixgod-Code
 
-### Senior SRE · Cloud Security · Cost Optimization · Self-Hosted AI Infrastructure
+### 10 年 SRE / 运维 · 自建 AI 基础设施 · 云成本与安全实战 · 轻量级自研 App
 
-I design, harden, and optimize production systems across cloud, VPS, homelab, and self-hosted AI environments.
-
-With 10 years of Senior SRE experience, my work focuses on:
-
-- Production security reviews, static auditing, and automated hardening
-- Cloud, VPS, and AI API cost optimization
-- Self-hosted AI infrastructure & OpenAI-compatible gateways
-- Cross-border networking and connectivity benchmarking
-- Encrypted off-site backups and edge uptime monitoring
-- Low-power homelab design and lifecycle management
-
-> **Available for Fixed-Scope Production Hardening & Cloud Cost Audits**  
-> Practical, outcome-focused reviews for VPS, cloud, homelab, and self-hosted AI environments.
+这里是个人技术实战与自学沉淀仓库，涵盖**自研安卓/桌面 AI 应用**、**服务器安全体检与成本熔断工具**、**跨境网络实测**以及**低功耗 HomeLab 运维手册**。所有公开项目均配有详细的中文安装与使用指南。
 
 ---
 
-## Featured Work
+## 📱 自研应用（开箱即用，带编译成品）
 
-### Native Android & Edge AI Apps
-
-| Repository | What it covers | Links |
-|---|---|---|
-| [`sixgod-tv`](https://github.com/sixgod-Code/sixgod-tv) | Lightweight, zero-ad native Android IPTV player (Media3 ExoPlayer) with parallel GitHub M3U/TXT aggregation, 6.5s auto-failover, cinema gestures, and PiP | [Release v1.1.0](https://github.com/sixgod-Code/sixgod-tv/releases/tag/v1.1.0) · [Repository](https://github.com/sixgod-Code/sixgod-tv) |
-| [`cyber-desk-ai`](https://github.com/sixgod-Code/cyber-desk-ai) | Turn any spare Android phone into a 7×24 Vector/EMO-style glowing-eyes AI desk companion (`Gemini Desk` Live + `Muse Desk` BLE v5 / Noise_XX voice) | [Release v1.2.0](https://github.com/sixgod-Code/cyber-desk-ai/releases/tag/v1.2.0) · [Repository](https://github.com/sixgod-Code/cyber-desk-ai) |
-
-### Security, Auditing & Automated Hardening
-
-| Repository | What it covers | Links |
-|---|---|---|
-| [`vibe-vps-audit`](https://github.com/sixgod-Code/vibe-vps-audit) | Zero-dependency VPS security auditing, production checks, and actionable hardening guidance | [Live Pages](https://sixgod-code.github.io/vibe-vps-audit/) · [Repository](https://github.com/sixgod-Code/vibe-vps-audit) |
-| [`docker-compose-sec-lint`](https://github.com/sixgod-Code/docker-compose-sec-lint) | Zero-dependency Python static security linter for `docker-compose.yml` & `Dockerfile` with A–F scoring and SARIF 2.1.0 | [Repository](https://github.com/sixgod-Code/docker-compose-sec-lint) |
-| [`selfhosted-ai-stack-hardening`](https://github.com/sixgod-Code/selfhosted-ai-stack-hardening) | Security patterns and operational hardening for self-hosted AI stacks | [Repository](https://github.com/sixgod-Code/selfhosted-ai-stack-hardening) |
-
-### Self-Hosted AI Infrastructure, Cost Guardrails & Reliability
-
-| Repository | What it covers | Links |
-|---|---|---|
-| [`prism-ai-gateway`](https://github.com/sixgod-Code/prism-ai-gateway) | Self-hosted OpenAI-compatible AI API relay gateway with 429/502 failover, model alias routing, and USD budget caps | [Repository](https://github.com/sixgod-Code/prism-ai-gateway) |
-| [`ai-bill-breaker`](https://github.com/sixgod-Code/ai-bill-breaker) | Zero-dependency Python 3.10+ Linux egress & multi-provider AI API budget circuit breaker (`vnstat` + burn-rate forecast, OpenAI/OpenRouter/Anthropic/Prism, HMAC-V2/Discord/Slack/Telegram, safe kill-switches, Prometheus) | [Repository](https://github.com/sixgod-Code/ai-bill-breaker) |
-| [`uptime-edge-lite`](https://github.com/sixgod-Code/uptime-edge-lite) | Global HTTP/API uptime monitor & dark-mode status dashboard on Cloudflare Workers + D1 + Cron Triggers | [Repository](https://github.com/sixgod-Code/uptime-edge-lite) |
-
-### Networking & Cross-Border Benchmarks
-
-| Repository | What it covers | Links |
-|---|---|---|
-| [`cross-border-ai-bench`](https://github.com/sixgod-Code/cross-border-ai-bench) | Cross-border AI connectivity, latency, throughput, and reliability benchmarking (6 regions × 4 protocols) | [Live Dashboard](https://sixgod-code.github.io/cross-border-ai-bench/) · [Repository](https://github.com/sixgod-Code/cross-border-ai-bench) |
-| [`vps-singbox-proxy-architecture`](https://github.com/sixgod-Code/vps-singbox-proxy-architecture) | VPS-based sing-box proxy architecture and deployment patterns | [Repository](https://github.com/sixgod-Code/vps-singbox-proxy-architecture) |
-| [`homeproxy-vs-openclash-playbook`](https://github.com/sixgod-Code/homeproxy-vs-openclash-playbook) | Practical comparison and deployment playbook for HomeProxy and OpenClash | [Repository](https://github.com/sixgod-Code/homeproxy-vs-openclash-playbook) |
-| [`phicomm-n1-immortalwrt-homeproxy`](https://github.com/sixgod-Code/phicomm-n1-immortalwrt-homeproxy) | Phicomm N1, ImmortalWrt, and HomeProxy deployment guidance | [Repository](https://github.com/sixgod-Code/phicomm-n1-immortalwrt-homeproxy) |
-
-### Low-Power HomeLab & Automation
-
-| Repository | What it covers | Links |
-|---|---|---|
-| [`pve-mini-pc-homelab-guide`](https://github.com/sixgod-Code/pve-mini-pc-homelab-guide) | Proxmox VE homelab design for compact, low-power mini PCs | [Repository](https://github.com/sixgod-Code/pve-mini-pc-homelab-guide) |
-| [`h618-armbian-guide`](https://github.com/sixgod-Code/h618-armbian-guide) | Armbian setup, tuning, and practical deployment guidance for H618 devices | [Repository](https://github.com/sixgod-Code/h618-armbian-guide) |
-| [`android-tv-debloat-aerial-guide`](https://github.com/sixgod-Code/android-tv-debloat-aerial-guide) | Android TV debloating and Aerial-based lightweight media setups | [Repository](https://github.com/sixgod-Code/android-tv-debloat-aerial-guide) |
+| 仓库 | 干什么用的 | 快速入口 |
+| :--- | :--- | :--- |
+| [`lumen-chat`](https://github.com/sixgod-Code/lumen-chat) | 极简私有大模型客户端（Windows `.exe` + 本地 Web），专为自建 `llama.cpp` / `llama-swap` / `Ollama` / `vLLM` 打造，支持多模型并排盲测对比 | [下载 Releases](https://github.com/sixgod-Code/lumen-chat/releases) · [保姆级指南](https://github.com/sixgod-Code/lumen-chat/blob/main/docs/GUIDE.md) |
+| [`sixgod-chat`](https://github.com/sixgod-Code/sixgod-chat) | 轻量安卓私有大模型聊天 App，手机直连自建模型服务，附 3 种服务端小白部署教程 | [查看项目](https://github.com/sixgod-Code/sixgod-chat) |
+| [`sixgod-tv`](https://github.com/sixgod-Code/sixgod-tv) | 零广告原生安卓 IPTV 电视直播播放器（Media3），并发聚合 M3U/TXT 源、6.5 秒卡顿自动换源、全屏手势与画中画 | [下载 v1.1.0](https://github.com/sixgod-Code/sixgod-tv/releases/tag/v1.1.0) · [查看项目](https://github.com/sixgod-Code/sixgod-tv) |
+| [`cyber-desk-ai`](https://github.com/sixgod-Code/cyber-desk-ai) | 把闲置旧安卓手机变成 7×24 赛博发光大眼睛 AI 语音桌宠（`Gemini Desk` + `Muse Desk` 双 App） | [下载 v1.2.0](https://github.com/sixgod-Code/cyber-desk-ai/releases/tag/v1.2.0) · [查看项目](https://github.com/sixgod-Code/cyber-desk-ai) |
 
 ---
 
-## What I Bring to Production
+## 🛡️ AI 网关、防超额熔断与云安全工具
 
-- **Security-first operations** — reduce attack surface without adding unnecessary complexity
-- **Cost-aware architecture** — identify waste, right-size infrastructure, and improve utilization
-- **Reliable automation** — make recurring operational work observable and repeatable
-- **Measured networking** — benchmark real-world performance instead of relying on assumptions
-- **Self-hosting pragmatism** — balance privacy, performance, maintenance, and total cost of ownership
-- **Clear documentation** — turn complex infrastructure decisions into usable runbooks and playbooks
-
----
-
-## Engagement Scope
-
-Best suited for fixed-scope work such as:
-
-- VPS and cloud security audits
-- Production hardening reviews & Ansible baseline automation
-- Cloud cost and AI API efficiency audits
-- Self-hosted AI stack & AI gateway reviews
-- Network architecture and cross-border performance benchmarking
-- Low-power homelab infrastructure planning
-- Operational runbooks, remediation plans, and deployment playbooks
+| 仓库 | 干什么用的 | 快速入口 |
+| :--- | :--- | :--- |
+| [`ai-bill-breaker`](https://github.com/sixgod-Code/ai-bill-breaker) | **v2.0** 零依赖 Linux 流量与 AI API 预算熔断器（`vnstat` + 重启续算 + 月底预测 + OpenAI/OpenRouter/Anthropic/Prism 账单 + 多渠道告警 + 安全断网/关机 + 一键 systemd） | [查看项目](https://github.com/sixgod-Code/ai-bill-breaker) |
+| [`prism-ai-gateway`](https://github.com/sixgod-Code/prism-ai-gateway) | **v2.1** 轻量自建 OpenAI 兼容 AI 中转网关（429/502 自动切流、美元硬限额、SSRF 防护、暗黑/浅色中文控制台与在线测试台） | [查看项目](https://github.com/sixgod-Code/prism-ai-gateway) |
+| [`vibe-vps-audit`](https://github.com/sixgod-Code/vibe-vps-audit) | 给 AI 编程新手的一键只读 VPS 安全体检脚本（24+ 项扫描，生成可视化 HTML 报告） | [在线演示](https://sixgod-code.github.io/vibe-vps-audit/) · [查看项目](https://github.com/sixgod-Code/vibe-vps-audit) |
+| [`docker-compose-sec-lint`](https://github.com/sixgod-Code/docker-compose-sec-lint) | 零依赖 `docker-compose.yml` 与 `Dockerfile` 静态安全查错工具（A–F 评分 + SARIF 2.1.0） | [查看项目](https://github.com/sixgod-Code/docker-compose-sec-lint) |
+| [`uptime-edge-lite`](https://github.com/sixgod-Code/uptime-edge-lite) | 基于 Cloudflare Workers + D1 免费额度的全球网站监控与暗黑状态页 | [查看项目](https://github.com/sixgod-Code/uptime-edge-lite) |
+| [`selfhosted-ai-stack-hardening`](https://github.com/sixgod-Code/selfhosted-ai-stack-hardening) | 私有 AI 工作栈（Docker + Caddy + UFW + Streamable HTTP MCP）生产安全加固与 SRE 成本复盘 | [查看项目](https://github.com/sixgod-Code/selfhosted-ai-stack-hardening) |
 
 ---
 
-## Connect
+## 🌐 跨境网络实测与旁路由实战
 
-- GitHub: [@sixgod-Code](https://github.com/sixgod-Code)
-- Projects: Browse the repositories above
-- Collaboration: Open an issue or start a discussion in the relevant repository
+| 仓库 | 干什么用的 | 快速入口 |
+| :--- | :--- | :--- |
+| [`cross-border-ai-bench`](https://github.com/sixgod-Code/cross-border-ai-bench) | 72 小时跨境 AI 与多协议代理压测套件（Reality / AnyTLS / Hysteria2 / CF-WS）与交互式图表看板 | [在线看板](https://sixgod-code.github.io/cross-border-ai-bench/) · [查看项目](https://github.com/sixgod-Code/cross-border-ai-bench) |
+| [`vps-singbox-proxy-architecture`](https://github.com/sixgod-Code/vps-singbox-proxy-architecture) | 现代自建代理全链路架构图解（直连 / CF 优选 / 家宽落地）与 GCP 195 GiB 流量熔断脚本 | [查看项目](https://github.com/sixgod-Code/vps-singbox-proxy-architecture) |
+| [`phicomm-n1-immortalwrt-homeproxy`](https://github.com/sixgod-Code/phicomm-n1-immortalwrt-homeproxy) | 斐讯 N1 刷 ImmortalWrt（k6.12）+ HomeProxy 双引擎旁路由与 1:1 冷备克隆手册 | [查看项目](https://github.com/sixgod-Code/phicomm-n1-immortalwrt-homeproxy) |
+| [`homeproxy-vs-openclash-playbook`](https://github.com/sixgod-Code/homeproxy-vs-openclash-playbook) | 旁路由 HomeProxy（sing-box）vs OpenClash（Mihomo）深度对比与双引擎一键热切换脚本 | [查看项目](https://github.com/sixgod-Code/homeproxy-vs-openclash-playbook) |
 
-> Build securely. Spend intentionally. Operate reliably.
+---
+
+## 🏠 低功耗 HomeLab 与家用设备折腾手册
+
+| 仓库 | 干什么用的 | 快速入口 |
+| :--- | :--- | :--- |
+| [`pve-mini-pc-homelab-guide`](https://github.com/sixgod-Code/pve-mini-pc-homelab-guide) | AMD 迷你主机部署 Proxmox VE 9、压到 4.6W 深度节能与纯净 Ubuntu 集群模板手册 | [查看项目](https://github.com/sixgod-Code/pve-mini-pc-homelab-guide) |
+| [`h618-armbian-guide`](https://github.com/sixgod-Code/h618-armbian-guide) | 全志 H618 矿渣盒刷 Armbian 进内置 128G eMMC、避坑指南与护盘/寿命体检脚本 | [查看项目](https://github.com/sixgod-Code/h618-armbian-guide) |
+| [`android-tv-debloat-aerial-guide`](https://github.com/sixgod-Code/android-tv-debloat-aerial-guide) | TCL / 小米智能电视免 Root 无损删广告包、换极简桌面与长辈开机直达机顶盒指南 | [查看项目](https://github.com/sixgod-Code/android-tv-debloat-aerial-guide) |
+
+---
+
+> 安全优先 · 理性控本 · 实测说话 · 持续自学
