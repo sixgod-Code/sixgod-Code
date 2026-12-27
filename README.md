@@ -45,6 +45,7 @@
 
 | 仓库 | 干什么用的 | 快速入口 |
 | :--- | :--- | :--- |
+| [`pve-amd-igpu-ai-hub`](https://github.com/sixgod-Code/pve-amd-igpu-ai-hub) | AMD 核显 52 GB Vulkan 统一显存全栈私有大模型实战（满血三强 + 双多模态视觉 + 100% 离线语音 + 匿名联网 + Open WebUI，含 6 步一键部署、8 大排障录与 SSE 压测套件） | [查看项目](https://github.com/sixgod-Code/pve-amd-igpu-ai-hub) · [保姆级部署教程](https://github.com/sixgod-Code/pve-amd-igpu-ai-hub/blob/main/README.md#%E4%BB%8E%E9%9B%B6%E5%88%B0%E4%B8%80%E5%AE%8C%E6%95%B4%E9%83%A8%E7%BD%B2%E6%95%99%E7%A8%8B%E4%BF%9D%E5%A7%86%E7%BA%A7) |
 | [`pve-mini-pc-homelab-guide`](https://github.com/sixgod-Code/pve-mini-pc-homelab-guide) | AMD 迷你主机部署 Proxmox VE 9、压到 4.6W 深度节能与纯净 Ubuntu 集群模板手册 | [查看项目](https://github.com/sixgod-Code/pve-mini-pc-homelab-guide) |
 | [`h618-armbian-guide`](https://github.com/sixgod-Code/h618-armbian-guide) | 全志 H618 矿渣盒刷 Armbian 进内置 128G eMMC、避坑指南与护盘/寿命体检脚本 | [查看项目](https://github.com/sixgod-Code/h618-armbian-guide) |
 | [`android-tv-debloat-aerial-guide`](https://github.com/sixgod-Code/android-tv-debloat-aerial-guide) | TCL / 小米智能电视免 Root 无损删广告包、换极简桌面与长辈开机直达机顶盒指南 | [查看项目](https://github.com/sixgod-Code/android-tv-debloat-aerial-guide) |
