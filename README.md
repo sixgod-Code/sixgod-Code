@@ -14,6 +14,7 @@
 | [`sixgod-chat`](https://github.com/sixgod-Code/sixgod-chat) | 轻量安卓私有大模型聊天 App，手机直连自建模型服务，附 3 种服务端小白部署教程 | [查看项目](https://github.com/sixgod-Code/sixgod-chat) |
 | [`sixgod-tv`](https://github.com/sixgod-Code/sixgod-tv) | 零广告原生安卓 IPTV 电视直播播放器（Media3），并发聚合 M3U/TXT 源、6.5 秒卡顿自动换源、全屏手势与画中画 | [下载 v1.1.0](https://github.com/sixgod-Code/sixgod-tv/releases/tag/v1.1.0) · [查看项目](https://github.com/sixgod-Code/sixgod-tv) |
 | [`cyber-desk-ai`](https://github.com/sixgod-Code/cyber-desk-ai) | 把闲置旧安卓手机变成 7×24 赛博发光大眼睛 AI 语音桌宠（`Gemini Desk` + `Muse Desk` 双 App） | [下载 v1.2.0](https://github.com/sixgod-Code/cyber-desk-ai/releases/tag/v1.2.0) · [查看项目](https://github.com/sixgod-Code/cyber-desk-ai) |
+| [`self-ai-chat`](https://github.com/sixgod-Code/self-ai-chat) | 100% 零第三方私密自建 AI Android 客户端（文字 + 实时语音通话），配套离线 `sherpa-onnx` SenseVoice + Kokoro 语音网关，全链路不经任何云语音平台 | [下载 v1.0.0](https://github.com/sixgod-Code/self-ai-chat/releases/tag/v1.0.0) · [查看项目](https://github.com/sixgod-Code/self-ai-chat) |
 
 ---
 
