@@ -39,6 +39,7 @@
 | [`vps-singbox-proxy-architecture`](https://github.com/sixgod-Code/vps-singbox-proxy-architecture) | 现代自建代理全链路架构图解（直连 / CF 优选 / 家宽落地）与 GCP 195 GiB 流量熔断脚本 | [查看项目](https://github.com/sixgod-Code/vps-singbox-proxy-architecture) |
 | [`phicomm-n1-immortalwrt-homeproxy`](https://github.com/sixgod-Code/phicomm-n1-immortalwrt-homeproxy) | 斐讯 N1 刷 ImmortalWrt（k6.12）+ HomeProxy 双引擎旁路由与 1:1 冷备克隆手册 | [查看项目](https://github.com/sixgod-Code/phicomm-n1-immortalwrt-homeproxy) |
 | [`homeproxy-vs-openclash-playbook`](https://github.com/sixgod-Code/homeproxy-vs-openclash-playbook) | 旁路由 HomeProxy（sing-box）vs OpenClash（Mihomo）深度对比与双引擎一键热切换脚本 | [查看项目](https://github.com/sixgod-Code/homeproxy-vs-openclash-playbook) |
+| [`android-travel-proxy-router`](https://github.com/sixgod-Code/android-travel-proxy-router) | 把 Root 安卓手机变成随身透明代理路由器（FlClash + VPN Hotspot 无线中继 / 热点 / USB 共享），含内核级流量原理图解、零泄露验收与小白保姆级部署手册 | [查看项目](https://github.com/sixgod-Code/android-travel-proxy-router) |
 
 ---
 
