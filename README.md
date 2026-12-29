@@ -6,6 +6,15 @@
 
 ---
 
+## ⭐ 核心置顶项目（云 + 端代理黄金两件套）
+
+| 顺位 | 置顶仓库 | 角色与核心价值 | 快速入口 |
+| :---: | :--- | :--- | :--- |
+| **#1 顶级置顶** | [`vps-pure-proxy-deploy`](https://github.com/sixgod-Code/vps-pure-proxy-deploy) | **基础底座（云端 VPS）** — 纯净 VPS 直连多协议部署方案（Reality / AnyTLS / Hy2 + 基础 CF-WS），一键关闭 30+ 垃圾公共优选源、清晰中文协议命名、SSH 防爆破与 GCP 195 GiB 流量熔断守护 | [查看项目](https://github.com/sixgod-Code/vps-pure-proxy-deploy) |
+| **#2 增强置顶** | [`luci-app-cfedge`](https://github.com/sixgod-Code/luci-app-cfedge) | **增强优选（路由端）** — OpenWrt / ImmortalWrt 极简原生 LuCI2 边缘优选插件（~16 KB `noarch`），走家里真实宽带物理直连实测，1 次测速自动驱动「VPS 套盾优选」与「CF-Workers 多国兜底」，0 秒热重载 OpenClash + 熔断保护 | [查看项目](https://github.com/sixgod-Code/luci-app-cfedge) |
+
+---
+
 ## 📱 自研应用（开箱即用，带编译成品）
 
 | 仓库 | 干什么用的 | 快速入口 |
@@ -42,6 +51,7 @@
 | [`android-travel-proxy-router`](https://github.com/sixgod-Code/android-travel-proxy-router) | 把 Root 安卓手机变成随身透明代理路由器（FlClash + VPN Hotspot 无线中继 / 热点 / USB 共享），含内核级流量原理图解、零泄露验收与小白保姆级部署手册 | [查看项目](https://github.com/sixgod-Code/android-travel-proxy-router) |
 | [`adspower-proxy-playbook`](https://github.com/sixgod-Code/adspower-proxy-playbook) | Linux AdsPower 指纹浏览器 + `mihomo` 本地多端口一对一代理与 Fail-Closed 防漏流实战手册（含并发探测批量导出与 SunBrowser 损坏内核无损修复脚本） | [查看项目](https://github.com/sixgod-Code/adspower-proxy-playbook) |
 | [`cfnew-workers-proxy-guide`](https://github.com/sixgod-Code/cfnew-workers-proxy-guide) | Cloudflare Workers 免费代理（CFnew `core-only`）纯中文小白 0→1 部署手册、北京联通全协议/优选 IP/ProxyIP 深度实测报告与零依赖边缘测速脚本 | [查看项目](https://github.com/sixgod-Code/cfnew-workers-proxy-guide) · [完整实测报告](https://github.com/sixgod-Code/cfnew-workers-proxy-guide/blob/main/docs/BENCHMARK_REPORT.md) |
+| [`vps-pure-proxy-deploy`](https://github.com/sixgod-Code/vps-pure-proxy-deploy) | 纯净 VPS 直连多协议一键部署底座（零垃圾公共优选、清晰协议命名模板、SSH 防爆破与 GCP 195 GiB 流量熔断，搭配 `luci-app-cfedge` 组成云+端两件套） | [查看项目](https://github.com/sixgod-Code/vps-pure-proxy-deploy) |
 | [`luci-app-cfedge`](https://github.com/sixgod-Code/luci-app-cfedge) | OpenWrt / ImmortalWrt 极简原生 LuCI2 Cloudflare 边缘优选插件（~16 KB `noarch`，内置 `GID 65534` 绕过透明代理实测、VPS 套盾与 CF Workers 多国双模块解耦、0 秒热重载 OpenClash 与 Fail-Safe 熔断保护） | [查看项目](https://github.com/sixgod-Code/luci-app-cfedge) |
 
 ---
