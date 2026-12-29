@@ -41,6 +41,7 @@
 | [`homeproxy-vs-openclash-playbook`](https://github.com/sixgod-Code/homeproxy-vs-openclash-playbook) | 旁路由 HomeProxy（sing-box）vs OpenClash（Mihomo）深度对比与双引擎一键热切换脚本 | [查看项目](https://github.com/sixgod-Code/homeproxy-vs-openclash-playbook) |
 | [`android-travel-proxy-router`](https://github.com/sixgod-Code/android-travel-proxy-router) | 把 Root 安卓手机变成随身透明代理路由器（FlClash + VPN Hotspot 无线中继 / 热点 / USB 共享），含内核级流量原理图解、零泄露验收与小白保姆级部署手册 | [查看项目](https://github.com/sixgod-Code/android-travel-proxy-router) |
 | [`adspower-proxy-playbook`](https://github.com/sixgod-Code/adspower-proxy-playbook) | Linux AdsPower 指纹浏览器 + `mihomo` 本地多端口一对一代理与 Fail-Closed 防漏流实战手册（含并发探测批量导出与 SunBrowser 损坏内核无损修复脚本） | [查看项目](https://github.com/sixgod-Code/adspower-proxy-playbook) |
+| [`cfnew-workers-proxy-guide`](https://github.com/sixgod-Code/cfnew-workers-proxy-guide) | Cloudflare Workers 免费代理（CFnew `core-only`）纯中文小白 0→1 部署手册、北京联通全协议/优选 IP/ProxyIP 深度实测报告与零依赖边缘测速脚本 | [查看项目](https://github.com/sixgod-Code/cfnew-workers-proxy-guide) · [完整实测报告](https://github.com/sixgod-Code/cfnew-workers-proxy-guide/blob/main/docs/BENCHMARK_REPORT.md) |
 
 ---
 
