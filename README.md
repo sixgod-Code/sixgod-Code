@@ -1,129 +1,128 @@
 # sixgod-Code
 
-### 10 年 SRE / 运维 · 纯净网络架构 · 自研多端 AI & 电视应用 · HomeLab 软硬件实战
+### 10 年运维 / SRE 实战仓库 · 居家折腾与个人提效工具集
 
-这里是个人全栈实战与沉淀仓库，围绕**云+端纯净跨境网络**、**智能电视去广告与直播**、**手机端私密 AI 与随身路由**、**斐讯 N1 / 全志 H618 / AMD 迷你主机 HomeLab** 以及 **云端 AI 网关与安全控本** 持续打磨。所有公开项目均配有详细的中文小白安装与实操指南。
+这里记录我自己在**跨境网络、电视去广告、手机自研 AI、斐讯 N1、AMD 小主机（PVE）、H618 盒子以及云服务器防超费与安全**上的真实落地方案。所有项目都带详细中文步骤，尽量让新手照着也能一次跑通。
 
 ---
 
-## 🔥 核心精选：云 + 端纯净网络双件套
+## 🌐 自建跨境网络：VPS 纯净部署与路由加速
 
-> 云端只留纯净多协议直连，路由端按本地真实宽带物理测速动态优选前置 CDN 与零 VPS 兜底——两套组合，永久抗封、零垃圾节点、全自动免维护。
+> 思路很简单：**云端只负责把服务器搭干净，路由器负责按家里真实宽带自动测速提速**。先搭底座，再装路由插件，省心抗封。
 
-| 顺位 | 仓库 | 干什么用的 | 快速入口 |
+| 顺序 | 项目 | 干什么用的 | 快速入口 |
 | :---: | :--- | :--- | :--- |
-| **#1** | [`vps-pure-proxy-deploy`](https://github.com/sixgod-Code/vps-pure-proxy-deploy) | **基础底座版：纯净 VPS 多协议直连方案** — 一键关闭 30+ 未实测公共优选源，仅留纯净核心协议（Reality / AnyTLS / Hy2 / CF-WS），含清晰中文协议命名、SSH 纯公钥防爆破与 GCP 195 GiB 流量熔断守护 | [查看项目](https://github.com/sixgod-Code/vps-pure-proxy-deploy) |
-| **#2** | [`luci-app-cfedge`](https://github.com/sixgod-Code/luci-app-cfedge) | **增强优选版：OpenWrt / ImmortalWrt 极简原生 LuCI2 边缘优选插件** — ~16 KB 全架构通用、零常驻内存，物理直连绕过代理实测，1 次测速驱动「VPS-CF加速」与「CF-Workers 多国兜底」，0 秒热重载 OpenClash + 零三方私有订阅 Worker + 一键离线二维码 | [查看项目](https://github.com/sixgod-Code/luci-app-cfedge) · [实测报告](https://github.com/sixgod-Code/luci-app-cfedge/blob/main/docs/CFNEW_BENCHMARK_REPORT.md) |
+| **1** | **纯净 VPS 代理部署**<br>`vps-pure-proxy-deploy` | 先把服务器搭干净：一键关掉几十个没测过的垃圾公共节点，只留直连核心协议；顺带配好 SSH 密钥防爆破，以及免费服务器 195G 流量防扣费关机保护 | [查看项目](https://github.com/sixgod-Code/vps-pure-proxy-deploy) |
+| **2** | **OpenWrt 路由优选加速插件**<br>`luci-app-cfedge` | 再给路由器装加速插件（仅 ~16 KB，不占内存）：每周走家里真实宽带测出最快的 CF 入口给 VPS 加速，顺带搭一套 0 元多国 Workers 备用线，支持自动同步手机小飞机并一键生成扫码二维码 | [查看项目](https://github.com/sixgod-Code/luci-app-cfedge) · [实测报告](https://github.com/sixgod-Code/luci-app-cfedge/blob/main/docs/CFNEW_BENCHMARK_REPORT.md) |
 
 ---
 
-## 📺 安卓智能电视：极简去广告 & 零广告直播
+## 📺 安卓智能电视：先清广告，再装直播
 
-> 把满屏开机广告、卡顿臃肿的客厅电视，还原成“打开就能看、长辈也会用”的纯净极速大屏。
+> 把开机全是广告、卡顿难用的客厅电视，改造成“打开就能看、老人也能轻松用”的干净大屏。
 
-| 仓库 | 干什么用的 | 快速入口 |
-| :--- | :--- | :--- |
-| [`sixgod-tv`](https://github.com/sixgod-Code/sixgod-tv) | **SixGod TV：零广告原生安卓 IPTV 电视直播播放器（Media3 ExoPlayer）** — 并发聚合 M3U/TXT 源、6.5 秒卡顿自动换源、全屏手势与画中画，电视/手机通吃 | [下载 v1.1.0](https://github.com/sixgod-Code/sixgod-tv/releases/tag/v1.1.0) · [查看项目](https://github.com/sixgod-Code/sixgod-tv) |
-| [`android-tv-debloat-aerial-guide`](https://github.com/sixgod-Code/android-tv-debloat-aerial-guide) | **TCL / 小米智能电视免 Root 无损精简指南** — 一键卸载 20+ 广告与埋点预装包、替换 Aerial 极简桌面、配置长辈开机直达机顶盒并支持完整无损还原 | [查看项目](https://github.com/sixgod-Code/android-tv-debloat-aerial-guide) |
-
----
-
-## 📱 移动端实战：自研私密 AI 客户端 & 随身路由玩法
-
-> 涵盖安卓 / iOS 自研私有大模型客户端（文字、视觉、100% 离线实时语音）、闲置旧手机赛博 AI 桌宠，以及把 Root 安卓机改造成随身透明代理路由器。
-
-| 仓库 | 干什么用的 | 快速入口 |
-| :--- | :--- | :--- |
-| [`sixgod-chat`](https://github.com/sixgod-Code/sixgod-chat) | **SixGod AI（Android）** — 轻量私有大模型聊天 App，直连自建 OpenAI 兼容接口，支持 SSE 流式输出、深度思考折叠、tok/s 实时测速与多模型 PK 竞技场 | [查看项目](https://github.com/sixgod-Code/sixgod-chat) |
-| [`self-ai-chat`](https://github.com/sixgod-Code/self-ai-chat) | **自建 AI 对话（Android）** — 100% 零第三方私密文字 + 实时语音对话客户端，配套离线 `sherpa-onnx`（SenseVoice STT + Kokoro TTS）语音网关，全链路不经任何云语音平台 | [下载 v1.0.0](https://github.com/sixgod-Code/self-ai-chat/releases/tag/v1.0.0) · [查看项目](https://github.com/sixgod-Code/self-ai-chat) |
-| [`self-ai-chat-ios`](https://github.com/sixgod-Code/self-ai-chat-ios) | **自建 AI 对话（iOS）** — 原生 SwiftUI 苹果客户端，完整支持私密文字、多模态视觉识图与 100% 离线实时语音对话 | [查看项目](https://github.com/sixgod-Code/self-ai-chat-ios) |
-| [`cyber-desk-ai`](https://github.com/sixgod-Code/cyber-desk-ai) | **赛博 AI 桌宠（`Gemini Desk` + `Muse Desk`）** — 把闲置旧安卓手机变成 7×24 发光大眼睛 AI 语音桌宠，支持旁路充电挂机 | [下载 v1.2.0](https://github.com/sixgod-Code/cyber-desk-ai/releases/tag/v1.2.0) · [查看项目](https://github.com/sixgod-Code/cyber-desk-ai) |
-| [`android-travel-proxy-router`](https://github.com/sixgod-Code/android-travel-proxy-router) | **Root 安卓随身透明代理路由器** — `FlClash` + `VPN Hotspot` 实现无线中继 / 并发热点 / USB 共享一拖多无感代理，含内核级流量图解、零泄露验收与保姆级教程 | [查看项目](https://github.com/sixgod-Code/android-travel-proxy-router) |
-
----
-
-## 📡 斐讯 N1 旁路由生态：刷机、双核调优与自研插件
-
-> 2W 低功耗 ARM64 神机全套玩法（配套核心自研插件见置顶 [`#2 luci-app-cfedge`](https://github.com/sixgod-Code/luci-app-cfedge)，更多规划插件见页底 Roadmap）。
-
-| 仓库 | 干什么用的 | 快速入口 |
-| :--- | :--- | :--- |
-| [`phicomm-n1-immortalwrt-homeproxy`](https://github.com/sixgod-Code/phicomm-n1-immortalwrt-homeproxy) | **斐讯 N1 刷 ImmortalWrt（k6.12）实战手册** — 写入内置 eMMC、HomeProxy / OpenClash 双引擎共存架构、单臂防降速优化与双机 1:1 冷备克隆方案 | [查看项目](https://github.com/sixgod-Code/phicomm-n1-immortalwrt-homeproxy) |
-| [`homeproxy-vs-openclash-playbook`](https://github.com/sixgod-Code/homeproxy-vs-openclash-playbook) | **HomeProxy（sing-box）vs OpenClash（Mihomo）深度实测对比** — 旁路由双内核性能/内存/分流实测与零冲突一键热切换脚本 | [查看项目](https://github.com/sixgod-Code/homeproxy-vs-openclash-playbook) |
-
----
-
-## 🖥️ AMD 迷你主机 & 本地满血私有 AI 集群
-
-> 4.6W 静音待机的客厅级 AMD 小主机：一套 Proxmox VE 9 同时承载 52 GB 核显统一显存私有大模型、离线语音与纯净虚拟机集群。
-
-| 仓库 | 干什么用的 | 快速入口 |
-| :--- | :--- | :--- |
-| [`pve-amd-igpu-ai-hub`](https://github.com/sixgod-Code/pve-amd-igpu-ai-hub) | **本地满血私有 AI 全栈** — PVE 9 + AMD 核显 52 GB Vulkan 统一显存实战（无审查三强 + 双多模态视觉 + 100% 离线语音 + 匿名联网 + 6 步一键部署与 SSE 压测套件） | [查看项目](https://github.com/sixgod-Code/pve-amd-igpu-ai-hub) · [保姆级教程](https://github.com/sixgod-Code/pve-amd-igpu-ai-hub/blob/main/README.md#%E4%BB%8E%E9%9B%B6%E5%88%B0%E4%B8%80%E5%AE%8C%E6%95%B4%E9%83%A8%E7%BD%B2%E6%95%99%E7%A8%8B%E4%BF%9D%E5%A7%86%E7%BA%A7) |
-| [`pve-mini-pc-homelab-guide`](https://github.com/sixgod-Code/pve-mini-pc-homelab-guide) | **AMD 迷你主机 Proxmox VE 9 调优手册** — 从零安装、压到 4.6W 深度节能、温度功耗监控栏与纯净 Ubuntu 虚拟机集群模板 | [查看项目](https://github.com/sixgod-Code/pve-mini-pc-homelab-guide) |
-| [`lumen-chat`](https://github.com/sixgod-Code/lumen-chat) | **LumenChat：本地私有大模型桌面客户端** — Windows `.exe` + 本地 Web，专为 `llama.cpp` / `llama-swap` / `Ollama` / `vLLM` 打造，支持多模型并排盲测对比 | [下载 Releases](https://github.com/sixgod-Code/lumen-chat/releases) · [保姆级指南](https://github.com/sixgod-Code/lumen-chat/blob/main/docs/GUIDE.md) |
-
----
-
-## 📦 全志 H618 低功耗 ARM 矿渣盒专区
-
-| 仓库 | 干什么用的 | 快速入口 |
-| :--- | :--- | :--- |
-| [`h618-armbian-guide`](https://github.com/sixgod-Code/h618-armbian-guide) | **全志 H618（4G+128G 千兆）刷 Armbian 进内置 eMMC 手册** — DTB 避坑、ZRAM / Ramlog 护盘优化、多机母版量产与 eMMC 寿命体检脚本 | [查看项目](https://github.com/sixgod-Code/h618-armbian-guide) |
-
----
-
-## ☁️ 云端 AI 网关、跨境压测与 SRE 安全控本工具箱
-
-> 面向云端自建服务的实战工具集：AI 网关容灾、流量与账单硬熔断、多协议长周期压测、安全体检审计与免费全球拨测。
-
-| 仓库 | 干什么用的 | 快速入口 |
-| :--- | :--- | :--- |
-| [`prism-ai-gateway`](https://github.com/sixgod-Code/prism-ai-gateway) | **Prism AI Gateway v2.1** — 轻量自建 OpenAI 兼容 AI 中转网关（429/502 自动切流、美元硬限额、SSRF 防护、暗黑/浅色中文控制台与在线测试台） | [查看项目](https://github.com/sixgod-Code/prism-ai-gateway) |
-| [`ai-bill-breaker`](https://github.com/sixgod-Code/ai-bill-breaker) | **AI & 流量账单熔断器 v2.0** — 零依赖 Linux 流量（`vnstat` + 月底预测）与多平台 AI API（OpenAI / OpenRouter / Anthropic / Prism）硬预算熔断守护 | [查看项目](https://github.com/sixgod-Code/ai-bill-breaker) |
-| [`selfhosted-ai-stack-hardening`](https://github.com/sixgod-Code/selfhosted-ai-stack-hardening) | **云端私有 AI 工作栈生产加固复盘** — Docker + Caddy + UFW + Streamable HTTP MCP 安全隔离架构与 SRE 控本实战 | [查看项目](https://github.com/sixgod-Code/selfhosted-ai-stack-hardening) |
-| [`cross-border-ai-bench`](https://github.com/sixgod-Code/cross-border-ai-bench) | **72 小时跨境 AI 与多协议代理压测套件** — 自动化对比 Reality / AnyTLS / Hysteria2 / CF-WS 晚高峰表现并生成交互式图表看板 | [在线看板](https://sixgod-code.github.io/cross-border-ai-bench/) · [查看项目](https://github.com/sixgod-Code/cross-border-ai-bench) |
-| [`adspower-proxy-playbook`](https://github.com/sixgod-Code/adspower-proxy-playbook) | **Linux AdsPower + Mihomo 多端口防漏流实战** — 指纹浏览器一对一独立代理、Fail-Closed 防漏流、批量探测导出与 SunBrowser 损坏内核无损修复 | [查看项目](https://github.com/sixgod-Code/adspower-proxy-playbook) |
-| [`vibe-vps-audit`](https://github.com/sixgod-Code/vibe-vps-audit) | **给 AI 编程新手的 VPS 一键安全体检脚本** — 纯只读 24+ 项基线扫描，自动生成可视化 HTML 体检报告 | [在线演示](https://sixgod-code.github.io/vibe-vps-audit/) · [查看项目](https://github.com/sixgod-Code/vibe-vps-audit) |
-| [`docker-compose-sec-lint`](https://github.com/sixgod-Code/docker-compose-sec-lint) | **Docker Compose / Dockerfile 静态安全审计器** — 零依赖 40 项规则扫描、A–F 评分与 SARIF 2.1.0 CI 集成 | [查看项目](https://github.com/sixgod-Code/docker-compose-sec-lint) |
-| [`uptime-edge-lite`](https://github.com/sixgod-Code/uptime-edge-lite) | **0 元全球网站监控与暗黑状态页** — 基于 Cloudflare Workers + D1 + Cron 免费额度的轻量边缘拨测系统 | [查看项目](https://github.com/sixgod-Code/uptime-edge-lite) |
-
----
-
-## 🗺️ 规划与待办方案（Roadmap · 待开发）
-
-> 延续 `luci-app-cfedge` 的「纯 POSIX、全架构 `noarch` ~15 KB、零常驻内存、原生 LuCI2 可视化、刷机可持久复刻」设计哲学，后续计划补齐以下 2 个 ImmortalWrt / OpenWrt 旁路由原生插件：
-
-| 状态 | 拟定项目名 | 核心定位 | 解决什么痛点 |
+| 顺序 | 项目 | 干什么用的 | 快速入口 |
 | :---: | :--- | :--- | :--- |
-| 📝 规划中 | **`luci-app-bypass-tune`** | **旁路由单臂极致调优与硬件健康体检面板** | 告别换机/重刷固件后到处翻笔记重敲 `sysctl`、`rc.local` 网卡多核绑核与单臂防火墙排坑命令，网页一键勾选持久化 + 红绿灯体检打分 |
-| 📝 规划中 | **`luci-app-proxyguard`** | **OpenClash / HomeProxy 双核互锁秒切与自愈看门狗** | 解决旁路由双代理内核切换繁琐、半夜主力节点断流或核心僵死导致家里断网的痛点，实现一键安全互锁切核 + 无感降级自愈 |
+| **1** | **电视免 Root 删广告与换桌面**<br>`android-tv-debloat-aerial-guide` | 先给电视瘦身：不用 Root，安全卸载小米 / TCL 电视二十多个开机广告和推广软件，换成极简桌面，开机直达机顶盒，随时可以无损还原 | [查看项目](https://github.com/sixgod-Code/android-tv-debloat-aerial-guide) |
+| **2** | **SixGod TV 零广告直播 App**<br>`sixgod-tv` | 再装好用的直播软件：自己写的安卓电视直播客户端，全程无广告，频道卡住几秒自动换线路，支持手势和画中画，电视和手机都能装 | [下载 v1.1.0](https://github.com/sixgod-Code/sixgod-tv/releases/tag/v1.1.0) · [查看项目](https://github.com/sixgod-Code/sixgod-tv) |
+
+---
+
+## 📱 手机实战：自研私密 AI 与旧机变神器
+
+> 自己写的一套多端私有 AI 客户端，加上闲置旧手机的两种超实用玩法：桌面 AI 桌宠和随身路由器。
+
+| 项目 | 干什么用的 | 快速入口 |
+| :--- | :--- | :--- |
+| **SixGod AI 安卓聊天客户端**<br>`sixgod-chat` | 手机直连自己搭的大模型，支持流式打字、展开思考过程、实时显示生成速度，还能让两个模型同屏对比回答 | [查看项目](https://github.com/sixgod-Code/sixgod-chat) |
+| **自建私密 AI 语音对话（安卓版）**<br>`self-ai-chat` | 支持文字和实时语音聊天，语音识别和语音播报全部跑在自己机器上，不经过任何第三方云平台，完全私密 | [下载 v1.0.0](https://github.com/sixgod-Code/self-ai-chat/releases/tag/v1.0.0) · [查看项目](https://github.com/sixgod-Code/self-ai-chat) |
+| **自建私密 AI 语音对话（苹果版）**<br>`self-ai-chat-ios` | iPhone 原生客户端，和安卓版一样支持私密文字、拍照识图以及 100% 离线实时语音对话 | [查看项目](https://github.com/sixgod-Code/self-ai-chat-ios) |
+| **旧安卓机变赛博 AI 桌宠**<br>`cyber-desk-ai` | 把闲置旧手机立在桌边，变成 24 小时待命的发光大眼睛 AI 语音桌宠（附旁路供电方案，长期插电不鼓包） | [下载 v1.2.0](https://github.com/sixgod-Code/cyber-desk-ai/releases/tag/v1.2.0) · [查看项目](https://github.com/sixgod-Code/cyber-desk-ai) |
+| **旧安卓机变随身透明路由器**<br>`android-travel-proxy-router` | 出差旅行神器：用 Root 旧安卓机开热点或接电脑 USB，连上它的手机电脑直接能看外网，不用每台设备单独装软件 | [查看项目](https://github.com/sixgod-Code/android-travel-proxy-router) |
+
+---
+
+## 📡 斐讯 N1 旁路由：刷机、选内核与自研插件
+
+> 功耗仅 2W 的百元旁路由神机全套教程。配套优选加速插件见上方 **「OpenWrt 路由优选加速插件」**，更多规划中的 N1 插件见页底待办。
+
+| 顺序 | 项目 | 干什么用的 | 快速入口 |
+| :---: | :--- | :--- | :--- |
+| **1** | **斐讯 N1 刷机与旁路由部署**<br>`phicomm-n1-immortalwrt-homeproxy` | 第一步刷机打底：把 ImmortalWrt 刷进 N1 内置存储，配好旁路由单臂防降速优化，以及两台 N1 的 1:1 冷备克隆方法 | [查看项目](https://github.com/sixgod-Code/phicomm-n1-immortalwrt-homeproxy) |
+| **2** | **HomeProxy 与 OpenClash 实测对比**<br>`homeproxy-vs-openclash-playbook` | 第二步选内核与切换：深度对比两个主流旁路由内核的内存占用、网速和稳定性，附带一套互不冲突的一键切换脚本 | [查看项目](https://github.com/sixgod-Code/homeproxy-vs-openclash-playbook) |
+
+---
+
+## 🖥️ AMD 迷你主机（PVE）：先装系统，再跑本地 AI
+
+> 4.6W 静音待机的客厅小主机，按顺序三步搞定：**先装 PVE 调好功耗 → 再跑满血本地大模型 → 最后用电脑客户端连上去聊天**。
+
+| 顺序 | 项目 | 干什么用的 | 快速入口 |
+| :---: | :--- | :--- | :--- |
+| **1** | **AMD 小主机装 PVE 与节能调优**<br>`pve-mini-pc-homelab-guide` | 第一步打地基：从零安装 PVE，调到 4.6W 超低静音待机，加上温度功耗面板，顺手做好干净的 Ubuntu 虚拟机模板 | [查看项目](https://github.com/sixgod-Code/pve-mini-pc-homelab-guide) |
+| **2** | **PVE 核显跑满血本地 AI 全栈**<br>`pve-amd-igpu-ai-hub` | 第二步搭本地 AI：在 PVE 里解锁 AMD 核显 52G 共享显存，在家直接跑满血大模型、看图识图、离线语音和匿名搜网，6 步脚本一键装完 | [查看项目](https://github.com/sixgod-Code/pve-amd-igpu-ai-hub) · [保姆级教程](https://github.com/sixgod-Code/pve-amd-igpu-ai-hub/blob/main/README.md#%E4%BB%8E%E9%9B%B6%E5%88%B0%E4%B8%80%E5%AE%8C%E6%95%B4%E9%83%A8%E7%BD%B2%E6%95%99%E7%A8%8B%E4%BF%9D%E5%A7%86%E7%BA%A7) |
+| **3** | **LumenChat 本地 AI 电脑客户端**<br>`lumen-chat` | 第三步日常使用：Windows 桌面版 + 网页版客户端，专门连家里自己搭的大模型，支持把多个模型放一起同屏盲测效果 | [下载 Releases](https://github.com/sixgod-Code/lumen-chat/releases) · [使用指南](https://github.com/sixgod-Code/lumen-chat/blob/main/docs/GUIDE.md) |
+
+---
+
+## 📦 全志 H618 盒子：百元低功耗 Linux 小主机
+
+| 项目 | 干什么用的 | 快速入口 |
+| :--- | :--- | :--- |
+| **H618 刷 Armbian 进内置存储**<br>`h618-armbian-guide` | 把几十块钱的 4G+128G 千兆矿渣盒刷成 Debian Linux 小服务器，包含避坑指南、内存日志防写坏硬盘优化、多台批量刷机和存储寿命检测 | [查看项目](https://github.com/sixgod-Code/h618-armbian-guide) |
+
+---
+
+## ☁️ 云端服务、安全体检与防超费工具
+
+> 平时运维云服务器和 AI 接口时攒下的实用工具：自建中转、防刷爆信用卡、上线前查漏洞、以及网络实测数据。
+
+| 项目 | 干什么用的 | 快速入口 |
+| :--- | :--- | :--- |
+| **自建 AI 接口中转网关**<br>`prism-ai-gateway` | 把多家 AI 接口统一收口管理，一家报错自动切备用通道，还能设美元花销硬上限防止超支，带中文管理后台 | [查看项目](https://github.com/sixgod-Code/prism-ai-gateway) |
+| **云端 AI 服务安全加固复盘**<br>`selfhosted-ai-stack-hardening` | 在云服务器上自己搭 AI 服务时，怎么把 Docker 和防火墙锁严实、不裸奔端口，同时把每个月的云账单压到最低 | [查看项目](https://github.com/sixgod-Code/selfhosted-ai-stack-hardening) |
+| **服务器流量与 AI 账单熔断器**<br>`ai-bill-breaker` | 盯紧服务器月流量和各大 AI 平台账单，快超免费额度或预算时自动发告警并断网/关机，防止睡一觉被扣爆信用卡 | [查看项目](https://github.com/sixgod-Code/ai-bill-breaker) |
+| **VPS 一键安全体检工具**<br>`vibe-vps-audit` | 给新手用的只读体检脚本：连上服务器跑一遍，就能查出密码登录、防火墙裸奔等 20 多项隐患，并生成直观的网页体检报告 | [在线演示](https://sixgod-code.github.io/vibe-vps-audit/) · [查看项目](https://github.com/sixgod-Code/vibe-vps-audit) |
+| **Docker 配置安全查错工具**<br>`docker-compose-sec-lint` | 上线前扫一遍 `docker-compose.yml` 和 `Dockerfile`，直接揪出明文密码、权限过大、高危挂载等常见安全坑并给出评分 | [查看项目](https://github.com/sixgod-Code/docker-compose-sec-lint) |
+| **0 元全球网站在线监控**<br>`uptime-edge-lite` | 用 Cloudflare 免费额度搭的网站监控和暗黑状态页，每几分钟自动巡检一次，网站挂了第一时间能发现 | [查看项目](https://github.com/sixgod-Code/uptime-edge-lite) |
+| **跨境代理协议 72 小时实测看板**<br>`cross-border-ai-bench` | 连续 72 小时自动化实测对比 Reality / AnyTLS / Hy2 / CF-WS 晚高峰速度和稳定性，带在线可视化图表 | [在线看板](https://sixgod-code.github.io/cross-border-ai-bench/) · [查看项目](https://github.com/sixgod-Code/cross-border-ai-bench) |
+| **指纹浏览器多端口防串号代理**<br>`adspower-proxy-playbook` | Linux 下给 AdsPower 每个环境配独立出口代理，断线自动阻断防止泄露真实 IP，顺带解决浏览器内核损坏无法启动的问题 | [查看项目](https://github.com/sixgod-Code/adspower-proxy-playbook) |
+
+---
+
+## 🗺️ 接下来打算做的项目（待办规划）
+
+> 继续延续「极简、不占内存、网页点点就能用、换设备不丢配置」的思路，后面计划再给 N1 / OpenWrt 旁路由补齐这 2 个实用插件：
+
+| 状态 | 拟定项目 | 打算解决什么问题 |
+| :---: | :--- | :--- |
+| 📝 规划中 | **旁路由一键调优与硬件体检插件**<br>`luci-app-bypass-tune` | 换盒子或重刷固件后，不用再翻笔记手敲一堆网卡绑核、TCP 加速和防火墙排坑命令；打开网页一键勾选保存，还能实时看芯片温度、存储磨损度和 DNS 防泄漏体检结果 |
+| 📝 规划中 | **旁路由双核一键切换与防断网守护**<br>`luci-app-proxyguard` | 解决 OpenClash 和 HomeProxy 来回手动切换麻烦的问题；网页点一下自动安全切核，半夜主力节点抽风时先自动切备用节点，彻底挂死再自愈并发通知，防止家里断网 |
 
 <details>
-<summary><b>📋 点击展开查看两项待办的详细设计方案</b></summary>
+<summary><b>📋 点击展开查看两项待办的详细落地方案</b></summary>
 
-### 1. `luci-app-bypass-tune`（旁路由单臂极致调优 & 体检面板）
-* **设计原则**：纯 POSIX `sh` + 原生 LuCI2 JS + `rpcd`，零 Python 依赖、零常驻进程，自动写入 `/etc/sysupgrade.conf` 保证升级不丢配置。
-* **Tab 1 — 一键体检评分**：
-  * **硬件健康**：实时读取 SoC 温度、可用内存、`/tmp` 占用、ARM 盒子内置 **eMMC 磨损寿命**（`life_time` / `pre_eol_info`）；
-  * **单臂防坑自检**：自动核查 `dhcp.lan.ignore=1`、`lan.masq=0`、`syn_flood=0`、`mtu_fix=0`、`drop_invalid=0` 与 `dnsmasq` TCP/UDP 53 劫持规则，异常标红并给一键修复建议；
-  * **网络与 DNS 防泄漏实测**：一键验证国内域名直连真实 IP、海外域名 Fake-IP 隔离、以及当前出海公网 IP 与延迟。
-* **Tab 2 — 网卡多核与内核调优**：
-  * **自适应多核卸载**：自动从 `/proc/interrupts` 识别网卡实际 IRQ 号并绑定独立 CPU 核（无需写死 IRQ，斐讯 N1 / NanoPi R3S / 任意 ARM 软路由通用），一键开启 `ethtool` 队列扩容 + `RPS / XPS / RFS`；
-  * **TCP 内核调优**：开关式持久化生成 `/etc/sysctl.d/99-bypass-tune.conf`（`BBR + fq`、收发缓冲区调大、关闭 `send_redirects`、开启 `tcp_be_liberal` 与 `MTU Probing`）。
+### 1. 旁路由一键调优与硬件体检插件（`luci-app-bypass-tune`）
+* **实现原则**：纯 Shell + 原生 LuCI2 网页，不需要 Python、不常驻后台，配置自动加入刷机保留清单。
+* **页面一 · 一键体检打分**：
+  * **硬件状态**：一眼看清芯片温度、可用内存、`/tmp` 占用，以及 N1 等盒子最关心的**内置存储磨损寿命**；
+  * **单臂防坑自检**：自动检查是否关了 DHCP、关了单臂 NAT 降速项、开了 DNS 防污染劫持，哪里不对直接标红提醒；
+  * **网络与 DNS 实测**：点一下就能验出国内网站有没有直连、海外网站有没有防污染、以及当前实际出口 IP。
+* **页面二 · 一键调优保存**：
+  * **网卡多核自动绑核**：自动识别网卡中断号（不写死设备型号，N1 / R3S / 其他软路由通用），一键开启多核分担与队列扩容；
+  * **网络参数加速**：开关式管理 `BBR`、大缓冲区和单臂防丢包参数，重启和刷机都不丢。
 
-### 2. `luci-app-proxyguard`（双核互锁秒切 & 轻量自愈看门狗）
-* **设计原则**：Cron 定时驱动（默认 5 分钟一次，0 常驻内存），带 POSIX 原子互斥锁防并发踩踏，所有动作均带健康回滚保护。
-* **Tab 1 — 一键安全互锁切核**：
-  * 自动识别本机已安装的 **OpenClash (Mihomo)** 与 **HomeProxy (sing-box)** 运行态；
-  * 网页一键「切至 HomeProxy」或「切回 OpenClash」：严格执行 **停旧核 → 等待释放 nftables/端口 → 启新核 → 实测 Google 204 & 出站 IP**，若新核启动失败或外网不通则自动回滚原核心。
-* **Tab 2 — 分级自愈看门狗与通知**：
-  * **一级软自愈（优先无感切节点）**：连续检测失败时，先通过 Mihomo API 自动从主力直连协议无缝降级切换到备用加速组（如 `VPS-CF加速` → `CF-Workers`），不重启核心、不断开局域网连接；
-  * **二级硬自愈（核心僵死恢复）**：检测到核心进程崩溃、内存超阈值或重启后仍不可达时，自动重启主力核心或按策略拉起冷备内核；
-  * **轻量告警推送**：支持自定义 Webhook / Bark / 邮件通知，仅在发生切换或故障恢复时推送，避免刷屏。
+### 2. 旁路由双核一键切换与防断网守护（`luci-app-proxyguard`）
+* **实现原则**：定时任务驱动（默认 5 分钟查一次，平时 0 内存占用），带并发防重入锁，切换失败自动回滚。
+* **页面一 · 双核一键安全互切**：
+  * 自动识别机内已装的 **OpenClash** 和 **HomeProxy**；
+  * 点一下就能安全切换：**先停旧内核 → 清干净残留规则 → 启新内核 → 实测外网通不通**，不通直接自动退回原内核。
+* **页面二 · 分级防断网自愈**：
+  * **轻度故障先切节点**：发现当前主力节点不通时，先通过接口自动切到备用加速或兜底节点，不断网、不重启；
+  * **重度故障再拉起核心**：遇到核心崩溃或内存异常时，自动重启主力核心或拉起备用内核，并可选发通知提醒。
 
 </details>
 
 ---
 
-> 安全优先 · 理性控本 · 实测说话 · 持续自学
+> 安全优先 · 理性控本 · 实测说话 · 持续折腾
