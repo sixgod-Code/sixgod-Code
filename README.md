@@ -36,8 +36,7 @@
 
 | 项目 | 说明 | 链接 |
 | :--- | :--- | :--- |
-| **SixGod AI（安卓聊天客户端）**<br>`sixgod-chat` | 轻量安卓 AI 对话应用，支持直连任意 OpenAI 兼容接口（本地或自建云端模型），提供流式输出、思考过程折叠、生成速度统计与双模型同屏对比 | [项目主页](https://github.com/sixgod-Code/sixgod-chat) |
-| **自建私密 AI 语音对话（Android）**<br>`self-ai-chat` | 全链路私有化的文字与实时语音对话安卓客户端，配套本地离线语音识别与合成网关，语音数据完全不经过任何第三方云平台 | [下载 v1.0.0](https://github.com/sixgod-Code/self-ai-chat/releases/tag/v1.0.0) · [项目主页](https://github.com/sixgod-Code/self-ai-chat) |
+| **Local AI（Rust 核心全能私有 AI 客户端 · Android）**<br>`local-ai` | 合并升级原文字版与语音版：基于 **Rust 原生核心（JNI 音频 DSP / 流式思考解析 / 全文检索）+ 原生安卓界面**，一站式支持多节点流式对话、视觉识图、100% 零第三方离线实时语音通话、多模型并发 PK 与原生 MCP 工具调用，配套完整服务端离线语音/联网/MCP 套件 | [下载 v2.0.0](https://github.com/sixgod-Code/local-ai/releases/tag/v2.0.0) · [项目主页](https://github.com/sixgod-Code/local-ai) |
 | **自建私密 AI 语音对话（iOS）**<br>`self-ai-chat-ios` | 原生 SwiftUI 打造的 iPhone 客户端，完整支持私密文字对话、拍照识图与 100% 离线实时语音交互 | [项目主页](https://github.com/sixgod-Code/self-ai-chat-ios) |
 | **赛博桌面 AI 语音伴侣**<br>`cyber-desk-ai` | 将闲置安卓手机改造为 24 小时常亮的桌面 AI 语音交互终端，配套电池旁路供电配置，避免长期插电导致电池鼓包 | [下载 v1.2.0](https://github.com/sixgod-Code/cyber-desk-ai/releases/tag/v1.2.0) · [项目主页](https://github.com/sixgod-Code/cyber-desk-ai) |
 | **安卓随身透明代理路由器**<br>`android-travel-proxy-router` | 将 Root 安卓手机改造为随身透明代理路由器，通过 Wi-Fi 热点、无线中继或 USB 共享网络，接入的手机与电脑无需单独安装代理客户端 | [项目主页](https://github.com/sixgod-Code/android-travel-proxy-router) |
