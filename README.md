@@ -11,7 +11,7 @@
 | 顺位 | 仓库 | 干什么用的 | 快速入口 |
 | :---: | :--- | :--- | :--- |
 | **#1** | [`vps-pure-proxy-deploy`](https://github.com/sixgod-Code/vps-pure-proxy-deploy) | **纯净 VPS 直连多协议部署方案（基础底座版）** — 一键关闭 30+ 垃圾公共优选源，仅留纯净核心协议（Reality / AnyTLS / Hy2 / CF-WS），含清晰中文协议命名、SSH 纯公钥防爆破与 GCP 195 GiB 流量熔断守护 | [查看项目](https://github.com/sixgod-Code/vps-pure-proxy-deploy) |
-| **#2** | [`luci-app-cfedge`](https://github.com/sixgod-Code/luci-app-cfedge) | **OpenWrt / ImmortalWrt 极简原生 LuCI2 边缘优选插件（增强优选版）** — ~16 KB 全架构通用，物理直连绕过代理实测，1 次测速自动驱动「VPS-CF加速」与「CF-Workers 多国兜底」，0 秒热重载 OpenClash + 零三方私有订阅 Worker + 一键离线二维码生成 | [查看项目](https://github.com/sixgod-Code/luci-app-cfedge) |
+| **#2** | [`luci-app-cfedge`](https://github.com/sixgod-Code/luci-app-cfedge) | **OpenWrt / ImmortalWrt 极简原生 LuCI2 边缘优选插件（增强优选版）** — ~16 KB 全架构通用，物理直连绕过代理实测，1 次测速自动驱动「VPS-CF加速」与「CF-Workers 多国兜底」，0 秒热重载 OpenClash + 零三方私有订阅 Worker + 一键离线二维码生成 + 完整实测报告 | [查看项目](https://github.com/sixgod-Code/luci-app-cfedge) · [实测报告](https://github.com/sixgod-Code/luci-app-cfedge/blob/main/docs/CFNEW_BENCHMARK_REPORT.md) |
 | **#3** | [`sixgod-tv`](https://github.com/sixgod-Code/sixgod-tv) | **零广告原生安卓 IPTV 电视直播播放器（Media3 ExoPlayer）** — 并发聚合 M3U/TXT 源、6.5 秒卡顿自动换源、全屏手势与画中画，电视/手机通吃 | [下载 v1.1.0](https://github.com/sixgod-Code/sixgod-tv/releases/tag/v1.1.0) · [查看项目](https://github.com/sixgod-Code/sixgod-tv) |
 | **#4** | [`sixgod-chat`](https://github.com/sixgod-Code/sixgod-chat) | **SixGod AI：轻量安卓私有大模型聊天 App** — 手机直连本地/自建 OpenAI 兼容模型，支持 SSE 流式输出、深度思考折叠、tok/s 实时测速与多模型 PK 竞技场 | [查看项目](https://github.com/sixgod-Code/sixgod-chat) |
 | **#5** | [`self-ai-chat`](https://github.com/sixgod-Code/self-ai-chat) | **自建 AI 对话：100% 零第三方私密文字 + 实时语音对话 Android 客户端** — 配套离线 `sherpa-onnx`（SenseVoice STT + Kokoro TTS）语音网关，全链路不经任何云语音平台 | [下载 v1.0.0](https://github.com/sixgod-Code/self-ai-chat/releases/tag/v1.0.0) · [查看项目](https://github.com/sixgod-Code/self-ai-chat) |
@@ -48,7 +48,6 @@
 
 | 仓库 | 干什么用的 | 快速入口 |
 | :--- | :--- | :--- |
-| [`cfnew-workers-proxy-guide`](https://github.com/sixgod-Code/cfnew-workers-proxy-guide) | Cloudflare Workers 免费代理（CFnew `core-only`）纯中文小白 0→1 部署手册、北京联通全协议/优选 IP/ProxyIP 深度实测报告与零依赖边缘测速脚本 | [查看项目](https://github.com/sixgod-Code/cfnew-workers-proxy-guide) · [完整实测报告](https://github.com/sixgod-Code/cfnew-workers-proxy-guide/blob/main/docs/BENCHMARK_REPORT.md) |
 | [`android-travel-proxy-router`](https://github.com/sixgod-Code/android-travel-proxy-router) | 把 Root 安卓手机变成随身透明代理路由器（FlClash + VPN Hotspot 无线中继 / 热点 / USB 共享），含内核级流量原理图解、零泄露验收与小白保姆级部署手册 | [查看项目](https://github.com/sixgod-Code/android-travel-proxy-router) |
 | [`adspower-proxy-playbook`](https://github.com/sixgod-Code/adspower-proxy-playbook) | Linux AdsPower 指纹浏览器 + `mihomo` 本地多端口一对一代理与 Fail-Closed 防漏流实战手册（含并发探测批量导出与 SunBrowser 损坏内核无损修复脚本） | [查看项目](https://github.com/sixgod-Code/adspower-proxy-playbook) |
 | [`cross-border-ai-bench`](https://github.com/sixgod-Code/cross-border-ai-bench) | 72 小时跨境 AI 与多协议代理压测套件（Reality / AnyTLS / Hysteria2 / CF-WS）与交互式图表看板 | [在线看板](https://sixgod-code.github.io/cross-border-ai-bench/) · [查看项目](https://github.com/sixgod-Code/cross-border-ai-bench) |
