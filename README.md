@@ -58,4 +58,40 @@
 
 ---
 
+## 🗺️ 规划与待办方案（Roadmap · 待开发）
+
+> 延续 `luci-app-cfedge` 的「纯 POSIX、全架构 `noarch` ~15 KB、零常驻内存、原生 LuCI2 可视化、刷机可持久复刻」设计哲学，后续计划补齐以下 2 个 ImmortalWrt / OpenWrt 旁路由原生插件：
+
+| 状态 | 拟定项目名 | 核心定位 | 解决什么痛点 |
+| :---: | :--- | :--- | :--- |
+| 📝 规划中 | **`luci-app-bypass-tune`** | **旁路由单臂极致调优与硬件健康体检面板** | 告别换机/重刷固件后到处翻笔记重敲 `sysctl`、`rc.local` 网卡多核绑核与单臂防火墙排坑命令，网页一键勾选持久化 + 红绿灯体检打分 |
+| 📝 规划中 | **`luci-app-proxyguard`** | **OpenClash / HomeProxy 双核互锁秒切与自愈看门狗** | 解决旁路由双代理内核切换繁琐、半夜主力节点断流或核心僵死导致家里断网的痛点，实现一键安全互锁切核 + 无感降级自愈 |
+
+<details>
+<summary><b>📋 点击展开查看两项待办的详细设计方案</b></summary>
+
+### 1. `luci-app-bypass-tune`（旁路由单臂极致调优 & 体检面板）
+* **设计原则**：纯 POSIX `sh` + 原生 LuCI2 JS + `rpcd`，零 Python 依赖、零常驻进程，自动写入 `/etc/sysupgrade.conf` 保证升级不丢配置。
+* **Tab 1 — 一键体检评分**：
+  * **硬件健康**：实时读取 SoC 温度、可用内存、`/tmp` 占用、ARM 盒子内置 **eMMC 磨损寿命**（`life_time` / `pre_eol_info`）；
+  * **单臂防坑自检**：自动核查 `dhcp.lan.ignore=1`、`lan.masq=0`、`syn_flood=0`、`mtu_fix=0`、`drop_invalid=0` 与 `dnsmasq` TCP/UDP 53 劫持规则，异常标红并给一键修复建议；
+  * **网络与 DNS 防泄漏实测**：一键验证国内域名直连真实 IP、海外域名 Fake-IP 隔离、以及当前出海公网 IP 与延迟。
+* **Tab 2 — 网卡多核与内核调优**：
+  * **自适应多核卸载**：自动从 `/proc/interrupts` 识别网卡实际 IRQ 号并绑定独立 CPU 核（无需写死 IRQ，斐讯 N1 / NanoPi R3S / 任意 ARM 软路由通用），一键开启 `ethtool` 队列扩容 + `RPS / XPS / RFS`；
+  * **TCP 内核调优**：开关式持久化生成 `/etc/sysctl.d/99-bypass-tune.conf`（`BBR + fq`、收发缓冲区调大、关闭 `send_redirects`、开启 `tcp_be_liberal` 与 `MTU Probing`）。
+
+### 2. `luci-app-proxyguard`（双核互锁秒切 & 轻量自愈看门狗）
+* **设计原则**：Cron 定时驱动（默认 5 分钟一次，0 常驻内存），带 POSIX 原子互斥锁防并发踩踏，所有动作均带健康回滚保护。
+* **Tab 1 — 一键安全互锁切核**：
+  * 自动识别本机已安装的 **OpenClash (Mihomo)** 与 **HomeProxy (sing-box)** 运行态；
+  * 网页一键「切至 HomeProxy」或「切回 OpenClash」：严格执行 **停旧核 → 等待释放 nftables/端口 → 启新核 → 实测 Google 204 & 出站 IP**，若新核启动失败或外网不通则自动回滚原核心。
+* **Tab 2 — 分级自愈看门狗与通知**：
+  * **一级软自愈（优先无感切节点）**：连续检测失败时，先通过 Mihomo API 自动从主力直连协议无缝降级切换到备用加速组（如 `VPS-CF加速` → `CF-Workers`），不重启核心、不断开局域网连接；
+  * **二级硬自愈（核心僵死恢复）**：检测到核心进程崩溃、内存超阈值或重启后仍不可达时，自动重启主力核心或按策略拉起冷备内核；
+  * **轻量告警推送**：支持自定义 Webhook / Bark / 邮件通知，仅在发生切换或故障恢复时推送，避免刷屏。
+
+</details>
+
+---
+
 > 安全优先 · 理性控本 · 实测说话 · 持续自学
