@@ -24,7 +24,7 @@
 | 项目 | 说明 | 链接 |
 | :--- | :--- | :--- |
 | **智能电视免 Root 去广告与换桌面**<br>`android-tv-debloat-aerial-guide` | 无需 Root，通过 ADB 安全移除小米 / TCL 电视内置的广告、埋点与推广应用，替换为极简无广告桌面，支持开机直达机顶盒并保留完整一键还原方案 | [项目主页](https://github.com/sixgod-Code/android-tv-debloat-aerial-guide) |
-| **Net TV（网络直连电视端）**<br>`sixgod-tv` | 装好就能直接连公网看直播的无广告播放器，不用搭路由器服务，支持卡顿自动换线、全屏手势和画中画小窗，手机和电视都能用 | [下载 v1.1.1](https://github.com/sixgod-Code/sixgod-tv/releases/tag/v1.1.1) · [项目主页](https://github.com/sixgod-Code/sixgod-tv) |
+| **Net TV（网络直连电视端）**<br>`net-tv` | 装好就能直接连公网看直播的无广告播放器，不用搭路由器服务，支持卡顿自动换线、全屏手势和画中画小窗，手机和电视都能用 | [下载 v1.1.2](https://github.com/sixgod-Code/net-tv/releases/tag/v1.1.2) · [项目主页](https://github.com/sixgod-Code/net-tv) |
 | **Local TV（本地极简电视端）**<br>`sixgod-tv-lite` | 专为老旧电视和遥控器设计的极简播放器，**需配合下方「路由器后台电视直播代理」使用**，打开直接全屏播放、上下键换台，极大降低电视内存占用 | [下载 v1.0.2](https://github.com/sixgod-Code/sixgod-tv-lite/releases/tag/v1.0.2) · [项目主页](https://github.com/sixgod-Code/sixgod-tv-lite) |
 | **路由器后台电视直播代理**<br>`luci-app-iptv-hub` | **配套上方「Local TV」使用**，装在 OpenWrt 路由器上的后台中转服务，自动筛选能看的直播源并转发给家里所有电视和手机，省去老电视找源慢、加载卡的烦恼 | [下载 v1.0.1](https://github.com/sixgod-Code/luci-app-iptv-hub/releases/tag/v1.0.1) · [项目主页](https://github.com/sixgod-Code/luci-app-iptv-hub) |
 
