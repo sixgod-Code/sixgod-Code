@@ -19,15 +19,15 @@
 
 ## 📺 安卓智能电视改造与直播
 
-> 先清理系统预装广告与臃肿桌面，再用路由端 Rust 聚合测活代理 + 极简纯遥控器端（或公网直连端），让老旧客厅电视也能低占用秒开流畅看直播。
+> 清理电视自带广告和臃肿桌面，配合路由端中转或直连播放器，让老电视也能流畅、无广告看电视直播。
 
 | 项目 | 说明 | 链接 |
 | :--- | :--- | :--- |
 | **智能电视免 Root 去广告与换桌面**<br>`android-tv-debloat-aerial-guide` | 无需 Root，通过 ADB 安全移除小米 / TCL 电视内置的广告、埋点与推广应用，替换为极简无广告桌面，支持开机直达机顶盒并保留完整一键还原方案 | [项目主页](https://github.com/sixgod-Code/android-tv-debloat-aerial-guide) |
-| **OpenWrt / ImmortalWrt 轻量 IPTV 聚合代理**<br>`luci-app-iptv-hub` | 纯 Rust 静态编译（~2.7 MB / 常驻仅 ~12 MB 内存）的路由端后台直播聚合网关 + 原生 LuCI2 面板：后台定时抓源并实测筛选活线，自动重写 HLS `.m3u8` 切片零拷贝明文转发，根治老电视 Android 6.0 证书过期与卡顿问题 | [下载 v1.0.1](https://github.com/sixgod-Code/luci-app-iptv-hub/releases/tag/v1.0.1) · [项目主页](https://github.com/sixgod-Code/luci-app-iptv-hub) |
-| **Local TV（极简局域网电视端）**<br>`sixgod-tv-lite` | 仅 ~2.3 MB 的纯遥控器安卓电视直播客户端（兼容 Android 6.0+ / 1 GB 内存老电视），配套 `luci-app-iptv-hub` 使用，无本地抓源与解析负担，启动直进全屏秒播、上下键换台、大字双栏台表 | [下载 v1.0.2](https://github.com/sixgod-Code/sixgod-tv-lite/releases/tag/v1.0.2) · [项目主页](https://github.com/sixgod-Code/sixgod-tv-lite) |
-| **Net TV（公网直连无广告直播播放器）**<br>`sixgod-tv` | 原 SixGod TV，无广告安卓公网 IPTV 直播播放器，支持多公开直播源并发聚合、6.5 秒卡顿自动切换备用线路、全屏亮度音量手势与画中画，同时适配安卓手机与电视 | [下载 v1.1.1](https://github.com/sixgod-Code/sixgod-tv/releases/tag/v1.1.1) · [项目主页](https://github.com/sixgod-Code/sixgod-tv) |
-| **SixGod 电视装机助手**<br>`sixgod-tv-installer` | 仅 81 KB 的合规电视本地 APK 装机与局域网网页快传工具（退出零后台驻留），基于官方 `FileProvider` 一键唤起原厂安装确认框，解决 TCL 等国产电视拦截静默 ADB 安装的痛点 | [下载 v1.0.0](https://github.com/sixgod-Code/sixgod-tv-installer/releases/tag/v1.0.0) · [项目主页](https://github.com/sixgod-Code/sixgod-tv-installer) |
+| **路由器后台电视直播代理**<br>`luci-app-iptv-hub` | 装在 OpenWrt 路由器上的后台中转服务（常驻仅 ~12 MB 内存），自动筛选能看的直播源并转发给家里所有电视和手机，省去老电视自己找源、加载慢和打不开的烦恼 | [下载 v1.0.1](https://github.com/sixgod-Code/luci-app-iptv-hub/releases/tag/v1.0.1) · [项目主页](https://github.com/sixgod-Code/luci-app-iptv-hub) |
+| **Local TV（本地极简电视端）**<br>`sixgod-tv-lite` | 仅 ~2.3 MB 的极简电视播放器，配合上面的路由器代理使用，专为老旧电视和遥控器设计，打开直接全屏播放、上下键换台，不占电视内存 | [下载 v1.0.2](https://github.com/sixgod-Code/sixgod-tv-lite/releases/tag/v1.0.2) · [项目主页](https://github.com/sixgod-Code/sixgod-tv-lite) |
+| **Net TV（网络直连电视端）**<br>`sixgod-tv` | 装好就能直接连公网看直播的无广告播放器，不用搭路由器服务，支持卡顿自动换线、全屏手势和画中画小窗，手机和电视都能用 | [下载 v1.1.1](https://github.com/sixgod-Code/sixgod-tv/releases/tag/v1.1.1) · [项目主页](https://github.com/sixgod-Code/sixgod-tv) |
+| **电视极简装机助手**<br>`sixgod-tv-installer` | 仅 81 KB 的电视安装包工具，手机或电脑浏览器传 APK 就能在电视上直接点安装，解决部分国产电视不好装软件、需要反复插拔 U 盘的问题 | [下载 v1.0.0](https://github.com/sixgod-Code/sixgod-tv-installer/releases/tag/v1.0.0) · [项目主页](https://github.com/sixgod-Code/sixgod-tv-installer) |
 
 ---
 
