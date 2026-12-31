@@ -30,13 +30,13 @@
 
 ---
 
-## 📱 移动端私有 AI 应用与旧机改造
+## 📱 多端私有 AI 应用与旧机改造
 
 > 自研多端私有大模型客户端，以及将闲置安卓手机改造为桌面 AI 终端或随身路由器的完整方案。
 
 | 项目 | 说明 | 链接 |
 | :--- | :--- | :--- |
-| **Local AI（Rust 核心全能私有 AI 客户端 · Android）**<br>`local-ai` | 合并升级原文字版与语音版：基于 **Rust 原生核心（JNI 音频 DSP / 流式思考解析 / 全文检索）+ 原生安卓界面**，一站式支持多节点流式对话、视觉识图、100% 零第三方离线实时语音通话、多模型并发 PK 与原生 MCP 工具调用，配套完整服务端离线语音/联网/MCP 套件 | [下载 v2.0.0](https://github.com/sixgod-Code/local-ai/releases/tag/v2.0.0) · [项目主页](https://github.com/sixgod-Code/local-ai) |
+| **Local AI（手机 + 电脑双端合体版）**<br>`local-ai` | 手机 + 电脑双端合体版 Local AI（Antigravity 极简深曜石界面 · Rust 原生安卓 + Windows 桌面端 · 零第三方语音 + Open WebUI 服务端 MCP 与双端云同步） | [下载 v3.0.0](https://github.com/sixgod-Code/local-ai/releases/tag/v3.0.0) · [项目主页](https://github.com/sixgod-Code/local-ai) |
 | **自建私密 AI 语音对话（iOS）**<br>`self-ai-chat-ios` | 原生 SwiftUI 打造的 iPhone 客户端，完整支持私密文字对话、拍照识图与 100% 离线实时语音交互 | [项目主页](https://github.com/sixgod-Code/self-ai-chat-ios) |
 | **赛博桌面 AI 语音伴侣**<br>`cyber-desk-ai` | 将闲置安卓手机改造为 24 小时常亮的桌面 AI 语音交互终端，配套电池旁路供电配置，避免长期插电导致电池鼓包 | [下载 v1.2.0](https://github.com/sixgod-Code/cyber-desk-ai/releases/tag/v1.2.0) · [项目主页](https://github.com/sixgod-Code/cyber-desk-ai) |
 | **安卓随身透明代理路由器**<br>`android-travel-proxy-router` | 将 Root 安卓手机改造为随身透明代理路由器，通过 Wi-Fi 热点、无线中继或 USB 共享网络，接入的手机与电脑无需单独安装代理客户端 | [项目主页](https://github.com/sixgod-Code/android-travel-proxy-router) |
@@ -56,13 +56,12 @@
 
 ## 🖥️ AMD 迷你主机（PVE）与本地私有 AI
 
-> 按实际落地顺序组织：先完成 PVE 底层安装与节能调优，再部署本地大模型全栈服务，最后搭配桌面客户端日常使用。
+> 按实际落地顺序组织：先完成 PVE 底层安装与节能调优，再部署本地大模型全栈服务，日常配合上方「Local AI」双端客户端使用。
 
 | 项目 | 说明 | 链接 |
 | :--- | :--- | :--- |
 | **AMD 迷你主机 PVE 安装与节能调优**<br>`pve-mini-pc-homelab-guide` | 从零在 AMD 迷你主机部署 PVE 虚拟化平台，涵盖 4.6W 低功耗静音调优、网页端硬件温度功耗监控与纯净 Ubuntu 虚拟机模板制作 | [项目主页](https://github.com/sixgod-Code/pve-mini-pc-homelab-guide) |
 | **PVE 核显本地私有 AI 全栈方案**<br>`pve-amd-igpu-ai-hub` | 在 PVE 中解锁 AMD 核显 52 GB 共享显存，本地部署大语言模型、多模态识图、离线语音对话与匿名联网搜索服务，附 6 步自动化部署与压测脚本 | [项目主页](https://github.com/sixgod-Code/pve-amd-igpu-ai-hub) · [部署教程](https://github.com/sixgod-Code/pve-amd-igpu-ai-hub/blob/main/README.md#%E4%BB%8E%E9%9B%B6%E5%88%B0%E4%B8%80%E5%AE%8C%E6%95%B4%E9%83%A8%E7%BD%B2%E6%95%99%E7%A8%8B%E4%BF%9D%E5%A7%86%E7%BA%A7) |
-| **LumenChat 本地大模型桌面客户端**<br>`lumen-chat` | 面向自建本地模型（llama.cpp / llama-swap / Ollama / vLLM）的 Windows 桌面与 Web 客户端，支持多模型同屏盲测对比与实时输出速率统计 | [下载 Releases](https://github.com/sixgod-Code/lumen-chat/releases) · [使用指南](https://github.com/sixgod-Code/lumen-chat/blob/main/docs/GUIDE.md) |
 
 ---
 
